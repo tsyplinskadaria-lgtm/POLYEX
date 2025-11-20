@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+	<title>Мій аккаунт</title>
+	<meta charset="UTF-8">
+	<meta name="format-detection" content="telephone=no">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="./css/style.min.css?_v=20250409003912">
+</head>
+
+<body>
+
+
+	<div class="wrapper">
+		<header class="header">
+			<div class="header__container">
+				<div class="header__blocks">
+					<div class="header__top">
+						<p class="header__top-descript">Безкоштовна доставка від 3 000 грн</p>
+
+						<div class="header__contact-info">
+							<div class="header__phone">
+								<img src="img/phone.svg" class="white-phone" alt="phone">
+								<img src="img/phone-black.svg" class="black-phone" alt="phone">
+								<a href="tel:+380504203925">+380 (50) 420 39 25</a>
+							</div>
+
+							<div class="header__email">
+								<img src="img/mail.svg" alt="mail">
+								<a href="mailto:example@example.com">example@example.com</a>
+							</div>
+						</div>
+					</div>
+
+					<div class="header__middle">
+						<a href="index.html" class="header__middle-logo">
+							<img src="img/logo.webp" alt="logo">
+						</a>
+
+						<div class="header__search">
+							<input type="text" class="search-input" placeholder="Пошук товару" id="header-search-input">
+							<button class="header__search-button">
+								<img src="img/svg/search.svg" alt="Search" class="search-icon search-black">
+								<img src="img/svg/search-white.svg" alt="Search" class="search-icon search-white">
+							</button>
+
+							<ul class="search-suggestions" id="header-search-suggestions">
+								<li>аропдлж</li>
+								<li>Композитна арматура</li>
+							</ul>
+
+
+						</div>
+
+						<div class="overlay3"></div>
+
+						<ul class="header__details">
+							<li class="header__details-item">
+								<a href="account-page.html" class="header__details-link">
+									<img src="img/svg/profile.svg" alt="profile">
+									<p>Вхід / Реєстрація</p>
+								</a>
+
+								<a href="basket.html" class="header__details-link header__details-basket" data-count="0">
+									<img src="img/svg/basket-black.svg" alt="basket">
+									<span class="counter"></span>
+									<p>Кошик</p>
+								</a>
+							</li>
+						</ul>
+					</div>
+
+					<div class="header__menu menu">
+
+						<ul class="menu__list-phone">
+							<li class="burger-menu">
+								<img src="img/main/burger-menu.svg" alt="Меню">
+							</li>
+
+							<li class="menu__search">
+								<input type="text" class="menu-search__input" placeholder="Пошук товару" id="menu-search-input">
+								<button class="menu__search-button">
+									<img src="img/svg/search.svg" alt="Пошук" class="menu-search__icon">
+								</button>
+
+								<!-- <ul class="search-suggestions-mobile" id="menu-search-suggestions">
+                            <li>аропдлж</li>
+                            <li>Композитна арматура</li>
+                        </ul> -->
+
+								<form action="" method="get">
+									<input type="text" name="5" class="search-input" placeholder="Пошук товару">
+									<input type="hidden" name="post_type" value="product">
+									<button type="submit"></button>
+								</form>
+							</li>
+
+							<li>
+								<a href="account-page.html" class="menu__details--link">
+									<img src="img/svg/profile.svg" alt="Профіль">
+								</a>
+							</li>
+
+							<li>
+								<a href="basket.html" class="menu__details--link menu__details--basket" data-count="0">
+									<img src="img/basket.webp" alt="basket"> <span class="counter"></span>
+								</a>
+							</li>
+						</ul>
+
+						<ul class="menu__list">
+							<li class="close-burger">&times;</li>
+
+							<li class="menu__item">
+								<a href="index.html" class="menu__link">Головна</a>
+							</li>
+
+							<li class="menu__item">
+								<a href="catalog-page.html" class="menu__link menu__link-list">
+									Товари
+									<img src="img/svg/arrow-menu.svg" alt="arrow" class="arrow-black">
+									<img src="img/svg/arrow-white01.svg" alt="arrow" class="arrow-white">
+								</a>
+								<div class="menu__dropdown">
+									<a href="catalog-page.html">Композитна арматура</a>
+									<a href="catalog-page.html">Опори для рослин</a>
+									<a href="catalog-page.html">Композитна сітка</a>
+									<a href="catalog-page.html">Дуги для парників</a>
+									<a href="catalog-page.html">Фіксатори</a>
+								</div>
+							</li>
+
+							<li class="menu__item">
+								<a href="about-page.html" class="menu__link">Про нас</a>
+							</li>
+
+							<li class="menu__item">
+								<a href="contacts-page.html" class="menu__link">Контакти</a>
+							</li>
+
+							<li class="menu__item">
+								<a href="#!" class="menu__link">Доставка та оплата</a>
+							</li>
+
+							<li class="menu__item">
+								<a href="#!" class="menu__link">Документи</a>
+							</li>
+
+							<li class="menu__item">
+								<a href="#!" class="menu__link">Портфоліо</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</header>
+
+		<div class="wrapper-container">
+			<section class="account">
+				<div class="account__container">
+					<!-- Breadcrumbs -->
+					<!-- 
+                    <nav class="breadcrumbs" aria-label="Breadcrumb">
+                        <ul class="breadcrumbs__list">
+
+                            <li class="breadcrumbs__item">
+                                <span class="breadcrumbs__current" aria-current="page">
+                                    <a href="index.html">Головна</a>
+                                </span>
+                            </li>
+
+                            <li class="breadcrumbs__item arrow-decor">
+                                <img src="img/svg/arrow-menu.svg" alt="decor">
+                            </li>
+
+                            <li class="breadcrumbs__item">
+                                <span class="breadcrumbs__current active__current" aria-current="page">Мій
+                                    аккаунт</span>
+                            </li>
+                        </ul>
+                    </nav> -->
+
+					<nav aria-label="breadcrumbs" class="rank-math-breadcrumb">
+						<p>
+							<a href="https://polyex.cat.pp.ua">Головна</a>
+							<!-- <span class="separator"> <img src="img/svg/arrow-menu.svg" alt="decor"> </span>
+                            <a href="https://polyex.cat.pp.ua/product-category/dugy-dlya-parnykiv/">Каталог
+                                товарів</a> -->
+							<span class="separator"> <img src="img/svg/arrow-menu.svg" alt="decor"> </span>
+							<span class="last">Мій
+								аккаунт</span>
+						</p>
+					</nav>
+
+					<!--  -->
+
+					<div class="account__blocks">
+						<h2 class="account__title">Мій акаунт</h2>
+						<div class="account__tabs">
+							<div class="account__tab account__tab--active" data-tab="login">Вхід</div>
+							<div class="account__tab" data-tab="register">Реєстрація</div>
+						</div>
+
+
+						<div id="login" class="account__form account__form--active">
+							<label>Ім’я користувача або пошта<span>*</span></label>
+							<input type="text" class="account__input" placeholder="Ivan">
+							<label>Пароль<span>*</span></label>
+							<div class="account__form-password2">
+								<div class="account__form-password">
+									<input type="password" class="account__input" placeholder="•••••••••••••">
+									<img src="img/svg/hide.svg" class="form-hide active" alt="hide">
+									<img src="img/svg/show.svg" class="form-show" alt="show">
+								</div>
+							</div>
+
+							<button class="account__button">Увійти</button>
+
+							<div class="account__form-wrapper">
+								<div class="account__form-checkbox">
+									<label for="rememberme">
+										<input type="checkbox" class="account__form-checkbox-input" id="rememberme" name="rememberme" value="forever">
+										<span class="account__form-checkbox-box"></span>
+										<p>Запам’ятати мене</p>
+									</label>
+								</div>
+								<a href="forgot-password.html" class="account__forgot" data-tab="forgot">Забули
+									пароль?</a>
+							</div>
+						</div>
+
+						<div id="register" class="account__form">
+							<label>Ім’я користувача або пошта<span>*</span></label>
+							<input type="text" class="account__input" placeholder="Ivan">
+
+							<div class="account__form-password2">
+								<label>Пароль<span>*</span></label>
+
+								<div class="account__form-password">
+									<input type="password" class="account__input" placeholder="•••••••••••••">
+									<img src="img/svg/hide.svg" class="form-hide active" alt="hide">
+									<img src="img/svg/show.svg" class="form-show" alt="show">
+								</div>
+
+							</div>
+
+							<div class="account__form-password2">
+								<label>Продублюйте пароль<span>*</span></label>
+
+								<div class="account__form-password">
+									<input type="password" class="account__input" placeholder="•••••••••••••">
+									<img src="img/svg/hide.svg" class="form-hide active" alt="hide">
+									<img src="img/svg/show.svg" class="form-show" alt="show">
+								</div>
+							</div>
+
+							<button class="account__button">Зареєструватися</button>
+						</div>
+
+						<!-- <div id="forgot" class="account__form account__form-reset">
+                            <h3>Скинути пароль</h3>
+                            <p>
+                                Введіть свою електронну адресу або номер телефону нижче, і ми надішлемо вам електронний
+                                лист з інструкціями щодо створення нового пароля
+                            </p>
+                            <label>Ваша пошта<span>*</span></label>
+                            <input type="text" class="account__input" placeholder="Ivan">
+                            <button class="account__button">Надіслати</button>
+                        </div> -->
+					</div>
+
+					<!--  -->
+					<button class="scroll-to-top">
+						↑
+					</button>
+				</div>
+			</section>
+		</div>
+
+		<footer class="footer" id="contact">
+			<div class="footer__container">
+				<a href="#!" class="footer__top">
+					<img class="footer__logo" src="img/logo.webp" alt="logo">
+				</a>
+				<div class="footer__blocks">
+					<div class="footer__menu">
+						<h3>Меню:</h3>
+
+						<div class="footer__menu-wrap">
+							<ul class="footer__menu-list">
+								<li class="footer__menu-item">
+									<a href="index.html">Головна</a>
+								</li>
+
+								<li class="footer__menu-item">
+									<a href="catalog-page.html">Товари</a>
+								</li>
+
+								<li class="footer__menu-item">
+									<a href="about-page.html">Про нас</a>
+								</li>
+
+								<li class="footer__menu-item">
+									<a href="contacts-page.html">Контакти</a>
+								</li>
+							</ul>
+
+							<ul>
+								<li>
+									<a href="#!">Доставка та оплата</a>
+								</li>
+
+								<li>
+									<a href="#!">Документи</a>
+								</li>
+
+								<li>
+									<a href="#!">Портфоліо</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+
+					<div class="footer__documentation">
+						<h3>Документація:</h3>
+
+						<ul>
+							<li>
+								<a href="privacy-policy.html">Політика конфіденційності</a>
+							</li>
+
+							<li>
+								<a href="#!">Умови використання</a>
+							</li>
+
+							<li>
+								<a href="#!">© 2024 ТОВ "Поліекс Україна". <br> Всі права захищені.</a>
+							</li>
+						</ul>
+					</div>
+
+					<div class="footer__contacts">
+						<h3>Контактна інформація:</h3>
+						<ul>
+							<li>
+								<a href="#!" class="bold">+380 (50) 640-07-48</a>
+							</li>
+
+							<li>
+								<a href="#!">polyex.sales@gmail.com</a>
+							</li>
+
+							<li>
+								<a href="#!"><span class="bold">м. Чернівці </span><br> Руська 136</a>
+							</li>
+						</ul>
+
+						<div class="footer__social" aria-label="Соціальні мережі">
+							<ul>
+								<li>
+									<a href="https://facebook.com" aria-label="Facebook">
+										<img src="img/main/footer-facebook.svg" alt="Facebook">
+									</a>
+								</li>
+								<li>
+									<a href="https://instagram.com" aria-label="Instagram">
+										<img src="img/main/footer-instagram.svg" alt="Instagram">
+									</a>
+								</li>
+								<li>
+									<a href="viber://chat?number=+123456789" aria-label="Viber">
+										<img src="img/main/footer-viber.svg" alt="Viber">
+									</a>
+								</li>
+								<li>
+									<a href="https://t.me/yourusername" aria-label="Telegram">
+										<img src="img/main/footer-telegram.svg" alt="Telegram">
+									</a>
+								</li>
+							</ul>
+						</div>
+
+
+					</div>
+				</div>
+			</div>
+		</footer>
+	</div>
+
+	<script src="js/app.min.js?_v=20250409003912"></script>
+</body>
+
+</html>

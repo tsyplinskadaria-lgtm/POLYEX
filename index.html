@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+	<title>Головна сторінка</title>
+	<meta charset="UTF-8">
+	<meta name="format-detection" content="telephone=no">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="./css/style.min.css?_v=20250409003912">
+
+</head>
+
+<body>
+
+	<div class="wrapper">
+		<header class="header">
+			<div class="header__container">
+				<div class="header__blocks">
+					<div class="header__top">
+						<p class="header__top-descript">Безкоштовна доставка від 3 000 грн</p>
+
+						<div class="header__contact-info">
+							<div class="header__phone">
+								<img src="img/phone.svg" class="white-phone" alt="phone">
+								<img src="img/phone-black.svg" class="black-phone" alt="phone">
+								<a href="tel:+380504203925">+380 (50) 420 39 25</a>
+							</div>
+
+							<div class="header__email">
+								<img src="img/mail.svg" alt="mail">
+								<a href="mailto:example@example.com">example@example.com</a>
+							</div>
+						</div>
+					</div>
+
+					<div class="header__middle">
+						<a href="index.html" class="header__middle-logo">
+							<img src="img/logo.webp" alt="logo">
+						</a>
+
+						<div class="header__search">
+							<input type="text" class="search-input" placeholder="Пошук товару" id="header-search-input">
+							<button class="header__search-button">
+								<img src="img/svg/search.svg" alt="Search" class="search-icon search-black">
+								<img src="img/svg/search-white.svg" alt="Search" class="search-icon search-white">
+							</button>
+
+							<ul class="search-suggestions" id="header-search-suggestions">
+								<li>аропдлж</li>
+								<li>Композитна арматура</li>
+							</ul>
+
+
+						</div>
+
+						<div class="overlay3"></div>
+
+						<ul class="header__details">
+							<li class="header__details-item">
+								<a href="account-page.html" class="header__details-link">
+									<img src="img/svg/profile.svg" alt="profile">
+									<p>Вхід / Реєстрація</p>
+								</a>
+
+								<a href="basket.html" class="header__details-link header__details-basket" data-count="0">
+									<img src="img/svg/basket-black.svg" alt="basket">
+									<span class="counter"></span>
+									<p>Кошик</p>
+								</a>
+							</li>
+						</ul>
+					</div>
+
+					<div class="header__menu menu">
+
+						<ul class="menu__list-phone">
+							<li class="burger-menu">
+								<img src="img/main/burger-menu.svg" alt="Меню">
+							</li>
+
+							<li class="menu__search">
+								<input type="text" class="menu-search__input" placeholder="Пошук товару" id="menu-search-input">
+								<button class="menu__search-button">
+									<img src="img/svg/search.svg" alt="Пошук" class="menu-search__icon">
+								</button>
+
+								<!-- <ul class="search-suggestions-mobile" id="menu-search-suggestions">
+                            <li>аропдлж</li>
+                            <li>Композитна арматура</li>
+                        </ul> -->
+
+								<form action="" method="get">
+									<input type="text" name="5" class="search-input" placeholder="Пошук товару">
+									<input type="hidden" name="post_type" value="product">
+									<button type="submit"></button>
+								</form>
+							</li>
+
+							<li>
+								<a href="account-page.html" class="menu__details--link">
+									<img src="img/svg/profile.svg" alt="Профіль">
+								</a>
+							</li>
+
+							<li>
+								<a href="basket.html" class="menu__details--link menu__details--basket" data-count="0">
+									<img src="img/basket.webp" alt="basket"> <span class="counter"></span>
+								</a>
+							</li>
+						</ul>
+
+						<ul class="menu__list">
+							<li class="close-burger">&times;</li>
+
+							<li class="menu__item">
+								<a href="index.html" class="menu__link">Головна</a>
+							</li>
+
+							<li class="menu__item">
+								<a href="catalog-page.html" class="menu__link menu__link-list">
+									Товари
+									<img src="img/svg/arrow-menu.svg" alt="arrow" class="arrow-black">
+									<img src="img/svg/arrow-white01.svg" alt="arrow" class="arrow-white">
+								</a>
+								<div class="menu__dropdown">
+									<a href="catalog-page.html">Композитна арматура</a>
+									<a href="catalog-page.html">Опори для рослин</a>
+									<a href="catalog-page.html">Композитна сітка</a>
+									<a href="catalog-page.html">Дуги для парників</a>
+									<a href="catalog-page.html">Фіксатори</a>
+								</div>
+							</li>
+
+							<li class="menu__item">
+								<a href="about-page.html" class="menu__link">Про нас</a>
+							</li>
+
+							<li class="menu__item">
+								<a href="contacts-page.html" class="menu__link">Контакти</a>
+							</li>
+
+							<li class="menu__item">
+								<a href="#!" class="menu__link">Доставка та оплата</a>
+							</li>
+
+							<li class="menu__item">
+								<a href="#!" class="menu__link">Документи</a>
+							</li>
+
+							<li class="menu__item">
+								<a href="#!" class="menu__link">Портфоліо</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</header>
+
+		<div class="wrapper-container">
+
+			<section class="main" style="background-image: url('img/main/bg.webp');">
+				<div class="main__container">
+					<div class="main__blocks">
+						<div class="slider-navigation">
+							<div class="slider-navigation_number">
+								<span id="page-indicator" class="page-indicator">01/ <span class="light">04</span></span>
+							</div>
+
+							<div class="slider-navigation_arrow">
+								<button id="prev">❮</button>
+								<button id="next">❯</button>
+							</div>
+						</div>
+
+						<div class="slider-pagination">
+							<div id="pagination-line"></div>
+						</div>
+
+						<div class="slider">
+							<div class="slider-wrap">
+
+								<div class="slider-content">
+
+									<div class="slide">
+										<div class="slide-text">
+											<div class="slide__left">
+												<h2 class="slide-title">Композитна арматура Polyex</h2>
+												<p class="slide-descript">Інноваційне рішення для сучасного будівництва!
+												</p>
+												<a href="#" class="slide__below-btn">
+													Дізнатися більше
+													<img src="img/svg/arrow-white.svg" alt="arrow">
+												</a>
+											</div>
+										</div>
+									</div>
+
+									<div class="slide">
+										<div class="slide-text">
+											<div class="slide__left">
+												<h2 class="slide-title">Надійність та довговічність</h2>
+												<p class="slide-descript">Гарантована якість та стійкість до корозії.
+												</p>
+												<a href="#" class="slide__below-btn">
+													Дізнатися більше
+													<img src="img/svg/arrow-white.svg" alt="arrow">
+												</a>
+											</div>
+										</div>
+									</div>
+
+									<div class="slide">
+										<div class="slide-text">
+											<div class="slide__left">
+												<h2 class="slide-title">Легкість та екологічність</h2>
+												<p class="slide-descript">Екологічно чистий матеріал для будь-якого
+													будівництва.</p>
+												<a href="#" class="slide__below-btn">
+													Дізнатися більше
+													<img src="img/svg/arrow-white.svg" alt="arrow">
+												</a>
+											</div>
+										</div>
+									</div>
+
+									<div class="slide">
+										<div class="slide-text">
+											<div class="slide__left">
+												<h2 class="slide-title">Економія та ефективність</h2>
+												<p class="slide-descript">Зменшуйте витрати та покращуйте якість
+													будівництва.</p>
+												<a href="#" class="slide__below-btn">
+													Дізнатися більше
+													<img src="img/svg/arrow-white.svg" alt="arrow">
+												</a>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+
+							<div class="slider__right" data-video-id="3z7TRd7tzhE">
+								<img src="img/main/main-picture.webp" alt="" loading="lazy">
+
+								<div class="slider__play">
+									<p>Відео з об’єктів </p>
+								</div>
+
+								<a href="#!" id="openBtn" class="slider__design-block" aria-label="Перейти"></a>
+							</div>
+						</div>
+
+						<ul class="main__prefer-list">
+							<li class="main__prefer-item">
+								<img src="img/main/prefer-01.svg" alt="" loading="lazy">
+								<h3>Економія</h3>
+								<p>
+									При заміні металевої арматури на
+									композитну ваша економін становиь більше 30% і це тільки матеріал
+								</p>
+							</li>
+
+							<li class="main__prefer-item">
+								<img src="img/main/solar_weigher-bold-duotone.svg" alt="" loading="lazy">
+								<h3>В 10 разів легша</h3>
+								<p>
+									Ви заощаджуєте на вартості доставки, завантаження, розвантаження. Значно скорочуєте
+									час намонтажіроботи.
+								</p>
+							</li>
+
+							<li class="main__prefer-item">
+								<img src="img/main/solar_waterdrops-bold-duotone.svg" alt="" loading="lazy">
+								<h3>100% не іржавіє</h3>
+								<p>
+									Стійка до гресивного серидовища. Вамне потрібно переживати про відновлювальні роботи
+									через корозію
+								</p>
+							</li>
+						</ul>
+					</div>
+				</div>
+
+				<div class="video-lightboxMain" id="videoLightboxMain">
+					<div class="video-lightboxMain__content">
+						<span class="video-lightboxMain__close">&times;</span>
+						<div class="video-lightboxMain__inner"></div>
+					</div>
+				</div>
+
+
+			</section>
+
+
+			<!-- Наші товари -->
+
+			<section class="products">
+				<div class="products__container">
+					<h2 class="title">Наші товари</h2>
+
+					<div class="products__blocks">
+						<div class="products__block block-1">
+							<h3>Композитна арматура</h3>
+							<p>Міцна, легка та стійка до корозії, ідеальна для довговічних конструкцій</p>
+
+							<img src="img/main/product-1.webp" class="products__block-img" alt="product">
+
+							<a href="catalog-page.html" class="products__arrow" aria-label="Перейти до товару">
+								<img src="img/svg/arrow.svg" alt="arrow">
+							</a>
+						</div>
+
+						<div class="products__block block-2">
+							<h3>Опори для рослин</h3>
+							<p>Вироблені для стабільної підтримки та здорового росту рослин</p>
+
+							<img src="img/main/product-2.webp" class="products__block-img" alt="product">
+
+
+							<a href="catalog-page.html" class="products__arrow" aria-label="Перейти до товару">
+								<img src="img/svg/arrow.svg" alt="arrow">
+							</a>
+						</div>
+
+						<div class="products__block block-3">
+							<h3>Композитна
+								сітка</h3>
+							<p>Надійна для армування і захисту конструкцій від пошкоджень</p>
+
+							<img src="img/main/product-3.webp" class="products__block-img block3-img" alt="product">
+
+
+							<a href="catalog-page.html" class="products__arrow" aria-label="Перейти до товару">
+								<img src="img/svg/arrow.svg" alt="arrow">
+							</a>
+						</div>
+
+						<div class="products__block large block-4">
+							<h3>Дуги для парників</h3>
+							<p>Ідеальні для забезпечення форми й стійкості парникових систем.</p>
+
+							<img src="img/main/product-4.webp" class="products__block-img block4-img" alt="product">
+
+							<a href="catalog-page.html" class="products__arrow" aria-label="Перейти до товару">
+								<img src="img/svg/arrow.svg" alt="arrow">
+							</a>
+						</div>
+
+						<div class="products__block block-5">
+							<h3>Фіксатори</h3>
+							<p>Швидка фіксація арматури</p>
+
+							<img src="img/main/product-5.webp" class="products__block-img" alt="product">
+
+
+							<a href="catalog-page.html" class="products__arrow" aria-label="Перейти до товару">
+								<img src="img/svg/arrow.svg" alt="arrow">
+							</a>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- Про нас -->
+
+			<section class="about">
+				<div class="about__container">
+					<div class="about__blocks">
+						<div class="about__top">
+							<img src="img/main/about-img.webp" alt="about" class="about__img">
+
+							<div class="about__content">
+								<h2 class="title">Про нас</h2>
+								<p class="about__content-descript">
+									Поліекс – ваш надійний партнер у галузі композитної арматури. З 2018 року ми надаємо
+									сучасні рішення для будівництва та агропромисловості. Команда професіоналів завжди
+									готова допомогти вам з вибором і надати підтримку для реалізації ваших проєктів.
+								</p>
+
+								<a href="#!" class="about__content-btn">
+									Дізнатися більше
+									<img src="img/svg/arrow-white.svg" alt="arrow">
+								</a>
+							</div>
+						</div>
+
+						<div class="about__below">
+							<div>
+								<div class="about__below-blocks">
+									<div class="about__below-block show">
+										<h3>Будівництво житлових і комерційних будівель:</h3>
+										<p>
+											армування фундаментів, стін, перекриттів для підвищення міцності та
+											довговічності.
+										</p>
+									</div>
+
+									<div class="about__below-block show">
+										<h3>Інфраструктурні проекти:</h3>
+										<p>
+											мости, дороги, тунелі, де потрібна висока стійкість до корозії та
+											навантажень.
+										</p>
+									</div>
+
+									<div class="about__below-block show">
+										<h3>Сільське господарство та садівництво:</h3>
+										<p>
+											підтримка для винограду, фруктових дерев, ягідних кущів.
+										</p>
+									</div>
+
+									<div class="about__below-block show">
+										<h3>Теплиці та парники:</h3>
+										<p>
+											створення структур для підтримки рослин у закритих приміщеннях.
+										</p>
+									</div>
+
+									<div class="about__below-block">
+										<h3>Армування бетонних конструкцій:</h3>
+										<p>
+											підвищення міцності стяжок, підлог, стін.
+										</p>
+									</div>
+
+									<div class="about__below-block">
+										<h3>Фасадні роботи:</h3>
+										<p>
+											зміцнення штукатурки, теплоізоляційних систем.
+										</p>
+									</div>
+
+									<div class="about__below-block">
+										<h3>Монтаж арматури:</h3>
+										<p>
+											забезпечення правильного положення арматури при заливці бетону.
+										</p>
+									</div>
+
+									<div class="about__below-block">
+										<h3>Захист арматури</h3>
+										<p>
+											створення необхідного захисного шару бетону між арматурою і зовнішнім
+											середовищем.
+										</p>
+									</div>
+								</div>
+
+								<a href="#!" class="about__below-btn">
+									Читати більше
+									<img src="img/svg/arrow-white.svg" alt="arrow">
+								</a>
+							</div>
+							<img src="img/main/about_img2.webp" alt="about" class="about__below-img">
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- Переваги -->
+
+			<section class="advantages">
+				<div class="advantages__container">
+					<div class="advantages__top">
+						<h2 class="title">Переваги <br> композитної арматури</h2>
+
+						<a href="#!" class="advantages__below-btn">
+							Дізнатися більше
+							<img src="img/svg/arrow-white.svg" alt="arrow">
+						</a>
+					</div>
+
+					<div class="advantages__blocks">
+						<div class="advantages__block">
+							<span class="advantages__design">01</span>
+							<img src="img/main/advantages-01.svg" alt="">
+							<h3>Висока міцність</h3>
+							<p>
+								Композитна арматура має підвищену міцність завдяки легким, міцним волокнам, тому
+								конструкції більш стійкі до механічних впливів і великих навантажень
+							</p>
+						</div>
+
+						<div class="advantages__block">
+							<span class="advantages__design">02</span>
+							<img src="img/main/advantages-02.svg" alt="">
+							<h3>Довговічність</h3>
+							<p>
+								Термін служби понад 80 років, оскільки не піддається руйнуванню внаслідок корозії, що
+								робить її надійним вибором для різноманітних будівельних проєктів
+							</p>
+						</div>
+
+						<div class="advantages__block">
+							<span class="advantages__design">03</span>
+
+							<img src="img/main/advantages-03.svg" alt="">
+							<h3>Екологічність</h3>
+							<p>
+								Безпечна для середовища, оскільки не виділяє шкідливих і токсичних речовин
+							</p>
+						</div>
+
+						<div class="advantages__block">
+							<span class="advantages__design">04</span>
+
+							<img src="img/main/advantages-04.svg" alt="">
+							<h3>Економічна ефективність</h3>
+							<p>
+								Поєднання легкості та довговічності композитної арматури знижує загальні витрати на
+								матеріали та обслуговування протягом всього експлуатаційного терміну
+							</p>
+						</div>
+
+
+						<div class="advantages__block">
+							<span class="advantages__design">05</span>
+
+							<img src="img/main/advantages-05.svg" alt="">
+							<h3>Корозійна стійкість</h3>
+							<p>
+								Завдяки особливим властивостям матеріалів, композитна арматура стійка до корозії, що
+								дозволяє їй зберігати свою структурну цілісність навіть в умовах підвищеної вологості та
+								агресивного середовища
+							</p>
+						</div>
+
+
+						<div class="advantages__block">
+							<span class="advantages__design">06</span>
+
+							<img src="img/main/advantages-06.svg" alt="">
+							<h3>Низька теплопровідність</h3>
+							<p>
+								Вона має низький коефіцієнт теплопровідності, що робить її в 100 разів ефективнішою у
+								збереженні тепла в будівлях
+							</p>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- Фотогалерея -->
+
+			<section class="photo-gallery">
+				<div class="photo-gallery__container">
+					<h2 class="title">Галерея</h2>
+					<div class="photo-gallery__blocks">
+						<div class="photo-gallery__block item1">
+							<img class="gallery-item" src="img/main/gallery-1.webp" alt="Image 1">
+						</div>
+						<div class="photo-gallery__block item2">
+							<img class="gallery-item" src="img/main/gallery-2.webp" alt="Image 2">
+						</div>
+						<div class="photo-gallery__block item3">
+							<img class="gallery-item" src="img/main/gallery-3.webp" alt="Image 3">
+						</div>
+
+						<div class="photo-gallery__block item4">
+							<img class="gallery-item" src="img/main/gallery-4.webp" alt="Image 4">
+						</div>
+						<div class="photo-gallery__block item5">
+							<img class="gallery-item" src="img/main/gallery-5.webp" alt="Image 5">
+						</div>
+						<div class="photo-gallery__block item6">
+							<img class="gallery-item" src="img/main/gallery-6.webp" alt="Image 6">
+						</div>
+					</div>
+				</div>
+
+
+				<!-- Lightbox Modal -->
+				<div class="lightbox-gallery" id="lightbox-gallery">
+					<div class="lightbox__content">
+						<button class="lightbox__prev" id="prev-lightbox">
+							<img src="img/catalog/arrow-orange.svg" alt="">
+						</button>
+						<img id="lightbox-image" alt="photo">
+						<button class="lightbox__next" id="next-lightbox">
+							<img src="img/catalog/arrow-orange.svg" alt="">
+						</button>
+						<button class="lightbox__close" id="close-lightbox">&times;</button>
+					</div>
+				</div>
+			</section>
+
+			<!-- Відгуки -->
+
+			<section class="reviews">
+				<div class="reviews__container">
+					<h2 class="title">Відгуки</h2>
+
+					<div class="reviews__blocks">
+
+						<div class="reviews__block-active">
+							<div class="reviews__top reviews__top-general">
+								<div class="reviews__left">
+									<div class="reviews__left-name">
+										<h3 class="reviews__name">Андрій</h3>
+										<div class="rating">
+											<img src="img/card/star-bold.svg" alt="rating">
+											<img src="img/card/star-bold.svg" alt="rating">
+											<img src="img/card/star-bold.svg" alt="rating">
+											<img src="img/card/star-bold.svg" alt="rating">
+											<img src="img/card/star-bold.svg" alt="rating">
+										</div>
+									</div>
+
+									<div class="reviews__left-below">
+										<p class="city">м. Київ</p>
+										<span class="data">14.09.2024</span>
+									</div>
+								</div>
+
+								<div class="reviews__descript">
+									<p>Дуже задоволений якістю композитної арматури, рекомендую!</p>
+								</div>
+							</div>
+
+							<div class="reviews__gallery">
+								<button class="reviews__gallery-prev" aria-label="Попереднє зображення">
+									<img src="img/svg/arrow-white.svg" class="arrow prev" alt="prev">
+								</button>
+
+								<div class="reviews__img active">
+									<img src="img/main/gallery-6.webp" alt="">
+								</div>
+
+								<div class="reviews__img">
+									<img src="img/main/product-2.webp" alt="">
+								</div>
+
+								<div class="reviews__img">
+									<img src="img/main/gallery-6.webp" alt="">
+								</div>
+
+								<div class="reviews__img active">
+									<img src="img/main/gallery-6.webp" alt="">
+								</div>
+
+								<div class="reviews__img">
+									<img src="img/main/product-2.webp" alt="">
+								</div>
+
+
+
+								<div class="pagination">
+									<span class="pagination-dot active"></span>
+									<span class="pagination-dot"></span>
+									<span class="pagination-dot"></span>
+									<span class="pagination-dot"></span>
+									<span class="pagination-dot"></span>
+								</div>
+
+								<button class="reviews__gallery-next" aria-label="Наступне зображення">
+									<img src="img/svg/arrow-white.svg" class="arrow next" alt="">
+								</button>
+							</div>
+						</div>
+
+						<div class="reviews__sidebar-wrap">
+
+							<button class="reviews__sidebar-prev">
+								<img src="img/svg/arrow-orange.svg" alt="next">
+							</button>
+
+							<div class="reviews__sidebar">
+								<div class="reviews__item" data-review-id="1">
+									<div class="reviews__top">
+										<div class="reviews__left">
+											<div class="reviews__left-name">
+												<h3 class="reviews__name">Сергій</h3>
+												<div class="rating">
+													<img src="img/card/star-bold.svg" alt="rating">
+													<img src="img/card/star-bold.svg" alt="rating">
+													<img src="img/card/star-bold.svg" alt="rating">
+													<img src="img/card/star-bold.svg" alt="rating">
+													<img src="img/card/star-bold.svg" alt="rating">
+												</div>
+											</div>
+
+											<div class="reviews__left-below">
+												<p class="city">м. Київ</p>
+												<span class="data">14.09.2024</span>
+											</div>
+										</div>
+
+										<div class="reviews__descript">
+											<p>Замовляли опори для рослин, все прийшло вчасно, товар якісний!</p>
+										</div>
+									</div>
+
+
+									<div class="reviews__gallery" style="display: none;">
+										<div class="reviews__img">
+											<img src="img/main/gallery-1.webp" alt="">
+										</div>
+
+										<div class="reviews__img">
+											<img src="img/main/gallery-2.webp" alt="">
+										</div>
+
+										<div class="reviews__img">
+											<img src="img/main/gallery-3.webp" alt="">
+										</div>
+
+										<div class="reviews__img">
+											<img src="img/main/gallery-1.webp" alt="">
+										</div>
+
+										<div class="reviews__img">
+											<img src="img/main/gallery-2.webp" alt="">
+										</div>
+									</div>
+								</div>
+
+								<div class="reviews__item" data-review-id="2">
+									<div class="reviews__top">
+										<div class="reviews__left">
+											<div class="reviews__left-name">
+												<h3 class="reviews__name">Олена</h3>
+												<div class="rating">
+													<img src="img/card/star-bold.svg" alt="rating">
+													<img src="img/card/star-bold.svg" alt="rating">
+													<img src="img/card/star-bold.svg" alt="rating">
+													<img src="img/card/star-bold.svg" alt="rating">
+													<img src="img/card/star-bold.svg" alt="rating">
+												</div>
+											</div>
+
+											<div class="reviews__left-below">
+												<p class="city">м. Львів</p>
+												<span class="data">14.09.2024</span>
+											</div>
+										</div>
+
+										<div class="reviews__descript">
+											<p>Оперативна доставка і ввічливий персонал, все сподобалося!</p>
+										</div>
+									</div>
+
+
+									<div class="reviews__gallery" style="display: none;">
+										<div class="reviews__img">
+											<img src="img/main/gallery-4.webp" alt="">
+										</div>
+
+										<div class="reviews__img">
+											<img src="img/main/gallery-5.webp" alt="">
+										</div>
+
+										<div class="reviews__img">
+											<img src="img/main/gallery-6.webp" alt="">
+										</div>
+									</div>
+								</div>
+
+								<div class="reviews__item" data-review-id="3">
+									<div class="reviews__top">
+										<div class="reviews__left">
+											<div class="reviews__left-name">
+												<h3 class="reviews__name">Олена</h3>
+												<div class="rating">
+													<img src="img/card/star-bold.svg" alt="rating">
+													<img src="img/card/star-bold.svg" alt="rating">
+													<img src="img/card/star-bold.svg" alt="rating">
+													<img src="img/card/star-bold.svg" alt="rating">
+													<img src="img/card/star-bold.svg" alt="rating">
+												</div>
+											</div>
+
+											<div class="reviews__left-below">
+												<p class="city">м. Одеса</p>
+												<span class="data">14.09.2024</span>
+											</div>
+										</div>
+
+										<div class="reviews__descript">
+											<p>Все супер! Дякую</p>
+										</div>
+									</div>
+
+
+									<div class="reviews__gallery" style="display: none;">
+										<div class="reviews__img">
+											<img src="img/main/gallery-7.webp" alt="">
+										</div>
+
+										<div class="reviews__img">
+											<img src="img/main/gallery-8.webp" alt="">
+										</div>
+
+										<div class="reviews__img">
+											<img src="img/main/gallery-9.webp" alt="">
+										</div>
+									</div>
+								</div>
+
+								<div class="reviews__item" data-review-id="4">
+									<div class="reviews__top">
+										<div class="reviews__left">
+											<div class="reviews__left-name">
+												<h3 class="reviews__name">Владислав</h3>
+												<div class="rating">
+													<img src="img/card/star-bold.svg" alt="rating">
+													<img src="img/card/star-bold.svg" alt="rating">
+													<img src="img/card/star-bold.svg" alt="rating">
+													<img src="img/card/star-bold.svg" alt="rating">
+													<img src="img/card/star-light.svg" alt="rating">
+												</div>
+											</div>
+
+											<div class="reviews__left-below">
+												<p class="city">м. Київ</p>
+												<span class="data">17.09.2024</span>
+											</div>
+										</div>
+
+										<div class="reviews__descript">
+											<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Natus autem
+												accusantium quo facilis quidem veritatis dolor, ratione pariatur sunt
+												porro
+												sequi itaque ad. Maiores alias ducimus aperiam quam, illum saepe?</p>
+										</div>
+									</div>
+
+
+									<div class="reviews__gallery" style="display: none;">
+										<div class="reviews__img">
+											<img src="img/main/gallery-1.webp" alt="">
+										</div>
+
+										<div class="reviews__img">
+											<img src="img/main/gallery-2.webp" alt="">
+										</div>
+
+										<div class="reviews__img">
+											<img src="img/main/gallery-3.webp" alt="">
+										</div>
+
+										<div class="reviews__img">
+											<img src="img/main/gallery-8.webp" alt="">
+										</div>
+
+										<div class="reviews__img">
+											<img src="img/main/gallery-9.webp" alt="">
+										</div>
+									</div>
+								</div>
+							</div>
+
+							<button class="reviews__sidebar-next">
+								<img src="img/svg/arrow-orange.svg" alt="next">
+							</button>
+						</div>
+
+					</div>
+				</div>
+			</section>
+
+			<!-- Відео -->
+
+			<section class="video-gallery">
+				<div class="video-gallery__container">
+					<h2 class="title">Відео Галерея</h2>
+					<div class="video-gallery__blocks">
+						<div class="video-gallery__block" data-video-id="3z7TRd7tzhE">
+							<img src="img/main/gallery-1.webp" class="video-gallery-main" alt="Image 1">
+
+							<a href="#!" class="video-gallery__design" aria-label="Переглянути відео"></a>
+						</div>
+					</div>
+				</div>
+
+				<div class="video-lightbox" id="videoLightbox">
+					<div class="video-lightbox__content">
+						<span class="video-lightbox__close">&times;</span>
+						<div class="video-lightbox__inner"></div>
+					</div>
+				</div>
+
+			</section>
+
+			<button class="scroll-to-top">
+				↑
+			</button>
+		</div>
+
+		<footer class="footer" id="contact">
+			<div class="footer__container">
+				<a href="#!" class="footer__top">
+					<img class="footer__logo" src="img/logo.webp" alt="logo">
+				</a>
+				<div class="footer__blocks">
+					<div class="footer__menu">
+						<h3>Меню:</h3>
+
+						<div class="footer__menu-wrap">
+							<ul class="footer__menu-list">
+								<li class="footer__menu-item">
+									<a href="index.html">Головна</a>
+								</li>
+
+								<li class="footer__menu-item">
+									<a href="catalog-page.html">Товари</a>
+								</li>
+
+								<li class="footer__menu-item">
+									<a href="about-page.html">Про нас</a>
+								</li>
+
+								<li class="footer__menu-item">
+									<a href="contacts-page.html">Контакти</a>
+								</li>
+							</ul>
+
+							<ul>
+								<li>
+									<a href="#!">Доставка та оплата</a>
+								</li>
+
+								<li>
+									<a href="#!">Документи</a>
+								</li>
+
+								<li>
+									<a href="#!">Портфоліо</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+
+					<div class="footer__documentation">
+						<h3>Документація:</h3>
+
+						<ul>
+							<li>
+								<a href="privacy-policy.html">Політика конфіденційності</a>
+							</li>
+
+							<li>
+								<a href="#!">Умови використання</a>
+							</li>
+
+							<li>
+								<a href="#!">© 2024 ТОВ "Поліекс Україна". <br> Всі права захищені.</a>
+							</li>
+						</ul>
+					</div>
+
+					<div class="footer__contacts">
+						<h3>Контактна інформація:</h3>
+						<ul>
+							<li>
+								<a href="#!" class="bold">+380 (50) 640-07-48</a>
+							</li>
+
+							<li>
+								<a href="#!">polyex.sales@gmail.com</a>
+							</li>
+
+							<li>
+								<a href="#!"><span class="bold">м. Чернівці </span><br> Руська 136</a>
+							</li>
+						</ul>
+
+						<div class="footer__social" aria-label="Соціальні мережі">
+							<ul>
+								<li>
+									<a href="https://facebook.com" aria-label="Facebook">
+										<img src="img/main/footer-facebook.svg" alt="Facebook">
+									</a>
+								</li>
+								<li>
+									<a href="https://instagram.com" aria-label="Instagram">
+										<img src="img/main/footer-instagram.svg" alt="Instagram">
+									</a>
+								</li>
+								<li>
+									<a href="viber://chat?number=+123456789" aria-label="Viber">
+										<img src="img/main/footer-viber.svg" alt="Viber">
+									</a>
+								</li>
+								<li>
+									<a href="https://t.me/yourusername" aria-label="Telegram">
+										<img src="img/main/footer-telegram.svg" alt="Telegram">
+									</a>
+								</li>
+							</ul>
+						</div>
+
+
+					</div>
+				</div>
+			</div>
+		</footer>
+	</div>
+
+	<script src="js/app.min.js?_v=20250409003912"></script>
+</body>
+
+</html>

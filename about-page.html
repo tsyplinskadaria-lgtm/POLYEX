@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+	<title>Про нас</title>
+	<meta charset="UTF-8">
+	<meta name="format-detection" content="telephone=no">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="./css/style.min.css?_v=20250409003912">
+</head>
+
+<body>
+
+	<div class="wrapper">
+		<header class="header">
+			<div class="header__container">
+				<div class="header__blocks">
+					<div class="header__top">
+						<p class="header__top-descript">Безкоштовна доставка від 3 000 грн</p>
+
+						<div class="header__contact-info">
+							<div class="header__phone">
+								<img src="img/phone.svg" class="white-phone" alt="phone">
+								<img src="img/phone-black.svg" class="black-phone" alt="phone">
+								<a href="tel:+380504203925">+380 (50) 420 39 25</a>
+							</div>
+
+							<div class="header__email">
+								<img src="img/mail.svg" alt="mail">
+								<a href="mailto:example@example.com">example@example.com</a>
+							</div>
+						</div>
+					</div>
+
+					<div class="header__middle">
+						<a href="index.html" class="header__middle-logo">
+							<img src="img/logo.webp" alt="logo">
+						</a>
+
+						<div class="header__search">
+							<input type="text" class="search-input" placeholder="Пошук товару" id="header-search-input">
+							<button class="header__search-button">
+								<img src="img/svg/search.svg" alt="Search" class="search-icon search-black">
+								<img src="img/svg/search-white.svg" alt="Search" class="search-icon search-white">
+							</button>
+
+							<ul class="search-suggestions" id="header-search-suggestions">
+								<li>аропдлж</li>
+								<li>Композитна арматура</li>
+							</ul>
+
+
+						</div>
+
+						<div class="overlay3"></div>
+
+						<ul class="header__details">
+							<li class="header__details-item">
+								<a href="account-page.html" class="header__details-link">
+									<img src="img/svg/profile.svg" alt="profile">
+									<p>Вхід / Реєстрація</p>
+								</a>
+
+								<a href="basket.html" class="header__details-link header__details-basket" data-count="0">
+									<img src="img/svg/basket-black.svg" alt="basket">
+									<span class="counter"></span>
+									<p>Кошик</p>
+								</a>
+							</li>
+						</ul>
+					</div>
+
+					<div class="header__menu menu">
+
+						<ul class="menu__list-phone">
+							<li class="burger-menu">
+								<img src="img/main/burger-menu.svg" alt="Меню">
+							</li>
+
+							<li class="menu__search">
+								<input type="text" class="menu-search__input" placeholder="Пошук товару" id="menu-search-input">
+								<button class="menu__search-button">
+									<img src="img/svg/search.svg" alt="Пошук" class="menu-search__icon">
+								</button>
+
+								<!-- <ul class="search-suggestions-mobile" id="menu-search-suggestions">
+                            <li>аропдлж</li>
+                            <li>Композитна арматура</li>
+                        </ul> -->
+
+								<form action="" method="get">
+									<input type="text" name="5" class="search-input" placeholder="Пошук товару">
+									<input type="hidden" name="post_type" value="product">
+									<button type="submit"></button>
+								</form>
+							</li>
+
+							<li>
+								<a href="account-page.html" class="menu__details--link">
+									<img src="img/svg/profile.svg" alt="Профіль">
+								</a>
+							</li>
+
+							<li>
+								<a href="basket.html" class="menu__details--link menu__details--basket" data-count="0">
+									<img src="img/basket.webp" alt="basket"> <span class="counter"></span>
+								</a>
+							</li>
+						</ul>
+
+						<ul class="menu__list">
+							<li class="close-burger">&times;</li>
+
+							<li class="menu__item">
+								<a href="index.html" class="menu__link">Головна</a>
+							</li>
+
+							<li class="menu__item">
+								<a href="catalog-page.html" class="menu__link menu__link-list">
+									Товари
+									<img src="img/svg/arrow-menu.svg" alt="arrow" class="arrow-black">
+									<img src="img/svg/arrow-white01.svg" alt="arrow" class="arrow-white">
+								</a>
+								<div class="menu__dropdown">
+									<a href="catalog-page.html">Композитна арматура</a>
+									<a href="catalog-page.html">Опори для рослин</a>
+									<a href="catalog-page.html">Композитна сітка</a>
+									<a href="catalog-page.html">Дуги для парників</a>
+									<a href="catalog-page.html">Фіксатори</a>
+								</div>
+							</li>
+
+							<li class="menu__item">
+								<a href="about-page.html" class="menu__link">Про нас</a>
+							</li>
+
+							<li class="menu__item">
+								<a href="contacts-page.html" class="menu__link">Контакти</a>
+							</li>
+
+							<li class="menu__item">
+								<a href="#!" class="menu__link">Доставка та оплата</a>
+							</li>
+
+							<li class="menu__item">
+								<a href="#!" class="menu__link">Документи</a>
+							</li>
+
+							<li class="menu__item">
+								<a href="#!" class="menu__link">Портфоліо</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</header>
+
+		<div class="wrapper-container">
+			<main class="company" style="background-image: url('img/about/about-bg.webp');">
+				<div class="company__container">
+
+					<!--  -->
+
+					<div class="company__blocks">
+						<!-- Breadcrumbs -->
+						<!-- 
+                        <nav class="breadcrumbs" aria-label="Breadcrumb">
+                            <ul class="breadcrumbs__list">
+
+                                <li class="breadcrumbs__item">
+                                    <span class="breadcrumbs__current" aria-current="page">
+                                        <a href="index.html">Головна</a>
+                                    </span>
+                                </li>
+
+                                <li class="breadcrumbs__item arrow-decor arrow-decor-white">
+                                    <img src="img/svg/arrow-white01.svg" alt="decor">
+                                </li>
+
+                                <li class="breadcrumbs__item">
+                                    <span class="breadcrumbs__current active__current" aria-current="page">Про
+                                        нас</span>
+                                </li>
+                            </ul>
+                        </nav> -->
+
+						<div class="breadcrumbs-white">
+							<nav aria-label="breadcrumbs" class="rank-math-breadcrumb">
+								<p>
+									<a href="https://polyex.cat.pp.ua">Головна</a>
+									<!-- <span class="separator"> <img src="img/svg/arrow-menu.svg" alt="decor"> </span>
+                                <a href="https://polyex.cat.pp.ua/product-category/dugy-dlya-parnykiv/">Каталог
+                                    товарів</a> -->
+									<span class="separator"> <img src="img/svg/arrow-white01.svg" alt="decor">
+									</span>
+									<span class="last">Про нас</span>
+								</p>
+							</nav>
+						</div>
+						<!--  -->
+
+						<div class="company__title">
+							<h2>Про компанію</h2>
+							<p> Поліекс – український лідер у виробництві композитної арматури, <span> яка
+									використовується в будівництві, агропромисловості, енергетиці та
+									інфраструктурі.</span>
+							</p>
+						</div>
+					</div>
+				</div>
+			</main>
+
+			<!-- description -->
+
+			<div class="description">
+				<div class="description__container">
+					<div class="description__blocks">
+						<div class="description__top">
+
+							<p>Вся продукція сертифікована відповідно до міжнародних стандартів, що гарантує її
+								ефективність
+								і
+								безпечність для довкілля.
+							</p>
+
+							<p>Обираючи Поліекс, ви отримуєте надійного партнера для реалізації проектів у різних
+								галузях.
+							</p>
+
+							<strong>Зв’яжіться з нами, щоб дізнатися більше про асортимент і можливості
+								співпраці.
+							</strong>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<!-- tell -->
+
+			<div class="tell">
+				<div class="tell__container">
+					<div class="tell__blocks">
+						<div class="tell__block tell__block-first">
+							<img src="img/about/01.webp" alt="img">
+
+							<a href="#!" class="tell__decor" data-video-id="3z7TRd7tzhE">
+								<img src="img/about/pause-orange.svg" alt="decor">
+								<p>Переглянути відео з об’єктів </p>
+							</a>
+						</div>
+
+						<!-- Lightbox -->
+
+						<div class="video-lightbox" id="videoLightbox">
+							<div class="video-lightbox__content">
+								<span class="video-lightbox__close">&times;</span>
+								<div class="video-lightbox__inner"></div>
+							</div>
+						</div>
+
+						<div class="tell__block tell__block-second">
+							<div class="tell__top">
+								<h2>Композитна арматура для об'єктів будь-якої складності.</h2>
+								<p>
+									Її легка вага та висока корозійна стійкість допомагають зменшити витрати на
+									транспортування та обслуговування. Завдяки пружності, вона чудово підходить для
+									умов, де звичайні матеріали можуть швидко зноситися через вологу чи агресивні
+									середовища.
+								</p>
+								<br>
+								<p>Рішення, що працюють на ваше майбутнє.</p>
+							</div>
+
+							<div class="tell__bellow">
+								<div>
+									<h2><span>6</span> років</h2>
+									<p>Досвіду та завзятої праці</p>
+								</div>
+
+								<div>
+									<h2 class="tell-decor"><span>30</span> тис.</h2>
+									<p>Задоволених замовників </p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<!-- Чому варто обрати нас? -->
+
+			<section class="whyUs">
+				<div class="whyUs__container">
+					<div class="whyUs__blocks">
+						<div class="whyUs__block">
+							<h2 class="title">Чому варто обирати нас?</h2>
+						</div>
+
+						<div class="whyUs__block">
+							<div class="whyUs__list">
+								<div class="whyUs__item">
+									<img src="img/about/icon-01.svg" alt="Переваги">
+									<h3>Стандарти якості</h3>
+									<p>
+										Наша продукція сертифікована відповідно до міжнародних стандартів, що гарантує
+										її високу надійність та безпечність у використанні.
+									</p>
+								</div>
+
+								<div class="whyUs__item">
+									<img src="img/about/icon-02.svg" alt="Переваги">
+									<h3>Перевірені рішення</h3>
+									<p>
+										Виробляємо продукцію, яка довела свою надійність у численних проєктах та різних
+										умовах експлуатації.
+									</p>
+								</div>
+
+								<div class="whyUs__item">
+									<img src="img/about/icon-03.svg" alt="Переваги">
+									<h3>Висока потужність виробництва</h3>
+									<p>
+										З використанням передових технологій, ми можемо задовольнити потреби навіть
+										найбільших проєктів у стислі терміни.
+									</p>
+								</div>
+
+								<div class="whyUs__item">
+									<img src="img/about/icon-04.svg" alt="Переваги">
+									<h3>Гарантована надійність</h3>
+									<p>
+										Наша арматура відповідає найвищим стандартам, забезпечуючи стабільний результат
+										і тривалий термін експлуатації.
+									</p>
+								</div>
+
+								<div class="whyUs__item">
+									<img src="img/about/icon-05.svg" alt="Переваги">
+									<h3>Команда професіоналів</h3>
+									<p>
+										Досвідчені фахівці нашої команди завжди на зв'язку й готові підтримати вас на
+										кожному етапі реалізації проєкту.
+
+									</p>
+								</div>
+							</div>
+						</div>
+
+					</div>
+				</div>
+			</section>
+
+			<button class="scroll-to-top">
+				↑
+			</button>
+		</div>
+
+		<footer class="footer" id="contact">
+			<div class="footer__container">
+				<a href="#!" class="footer__top">
+					<img class="footer__logo" src="img/logo.webp" alt="logo">
+				</a>
+				<div class="footer__blocks">
+					<div class="footer__menu">
+						<h3>Меню:</h3>
+
+						<div class="footer__menu-wrap">
+							<ul class="footer__menu-list">
+								<li class="footer__menu-item">
+									<a href="index.html">Головна</a>
+								</li>
+
+								<li class="footer__menu-item">
+									<a href="catalog-page.html">Товари</a>
+								</li>
+
+								<li class="footer__menu-item">
+									<a href="about-page.html">Про нас</a>
+								</li>
+
+								<li class="footer__menu-item">
+									<a href="contacts-page.html">Контакти</a>
+								</li>
+							</ul>
+
+							<ul>
+								<li>
+									<a href="#!">Доставка та оплата</a>
+								</li>
+
+								<li>
+									<a href="#!">Документи</a>
+								</li>
+
+								<li>
+									<a href="#!">Портфоліо</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+
+					<div class="footer__documentation">
+						<h3>Документація:</h3>
+
+						<ul>
+							<li>
+								<a href="privacy-policy.html">Політика конфіденційності</a>
+							</li>
+
+							<li>
+								<a href="#!">Умови використання</a>
+							</li>
+
+							<li>
+								<a href="#!">© 2024 ТОВ "Поліекс Україна". <br> Всі права захищені.</a>
+							</li>
+						</ul>
+					</div>
+
+					<div class="footer__contacts">
+						<h3>Контактна інформація:</h3>
+						<ul>
+							<li>
+								<a href="#!" class="bold">+380 (50) 640-07-48</a>
+							</li>
+
+							<li>
+								<a href="#!">polyex.sales@gmail.com</a>
+							</li>
+
+							<li>
+								<a href="#!"><span class="bold">м. Чернівці </span><br> Руська 136</a>
+							</li>
+						</ul>
+
+						<div class="footer__social" aria-label="Соціальні мережі">
+							<ul>
+								<li>
+									<a href="https://facebook.com" aria-label="Facebook">
+										<img src="img/main/footer-facebook.svg" alt="Facebook">
+									</a>
+								</li>
+								<li>
+									<a href="https://instagram.com" aria-label="Instagram">
+										<img src="img/main/footer-instagram.svg" alt="Instagram">
+									</a>
+								</li>
+								<li>
+									<a href="viber://chat?number=+123456789" aria-label="Viber">
+										<img src="img/main/footer-viber.svg" alt="Viber">
+									</a>
+								</li>
+								<li>
+									<a href="https://t.me/yourusername" aria-label="Telegram">
+										<img src="img/main/footer-telegram.svg" alt="Telegram">
+									</a>
+								</li>
+							</ul>
+						</div>
+
+
+					</div>
+				</div>
+			</div>
+		</footer>
+	</div>
+
+	<script src="js/app.min.js?_v=20250409003912"></script>
+</body>
+
+</html>

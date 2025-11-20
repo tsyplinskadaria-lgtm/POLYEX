@@ -1,0 +1,1272 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+	<title>Сторінка товару</title>
+	<meta charset="UTF-8">
+	<meta name="format-detection" content="telephone=no">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="./css/style.min.css?_v=20250409003912">
+</head>
+
+<body>
+
+
+	<div class="wrapper">
+		<header class="header">
+			<div class="header__container">
+				<div class="header__blocks">
+					<div class="header__top">
+						<p class="header__top-descript">Безкоштовна доставка від 3 000 грн</p>
+
+						<div class="header__contact-info">
+							<div class="header__phone">
+								<img src="img/phone.svg" class="white-phone" alt="phone">
+								<img src="img/phone-black.svg" class="black-phone" alt="phone">
+								<a href="tel:+380504203925">+380 (50) 420 39 25</a>
+							</div>
+
+							<div class="header__email">
+								<img src="img/mail.svg" alt="mail">
+								<a href="mailto:example@example.com">example@example.com</a>
+							</div>
+						</div>
+					</div>
+
+					<div class="header__middle">
+						<a href="index.html" class="header__middle-logo">
+							<img src="img/logo.webp" alt="logo">
+						</a>
+
+						<div class="header__search">
+							<input type="text" class="search-input" placeholder="Пошук товару" id="header-search-input">
+							<button class="header__search-button">
+								<img src="img/svg/search.svg" alt="Search" class="search-icon search-black">
+								<img src="img/svg/search-white.svg" alt="Search" class="search-icon search-white">
+							</button>
+
+							<ul class="search-suggestions" id="header-search-suggestions">
+								<li>аропдлж</li>
+								<li>Композитна арматура</li>
+							</ul>
+
+
+						</div>
+
+						<div class="overlay3"></div>
+
+						<ul class="header__details">
+							<li class="header__details-item">
+								<a href="account-page.html" class="header__details-link">
+									<img src="img/svg/profile.svg" alt="profile">
+									<p>Вхід / Реєстрація</p>
+								</a>
+
+								<a href="basket.html" class="header__details-link header__details-basket" data-count="0">
+									<img src="img/svg/basket-black.svg" alt="basket">
+									<span class="counter"></span>
+									<p>Кошик</p>
+								</a>
+							</li>
+						</ul>
+					</div>
+
+					<div class="header__menu menu">
+
+						<ul class="menu__list-phone">
+							<li class="burger-menu">
+								<img src="img/main/burger-menu.svg" alt="Меню">
+							</li>
+
+							<li class="menu__search">
+								<input type="text" class="menu-search__input" placeholder="Пошук товару" id="menu-search-input">
+								<button class="menu__search-button">
+									<img src="img/svg/search.svg" alt="Пошук" class="menu-search__icon">
+								</button>
+
+								<!-- <ul class="search-suggestions-mobile" id="menu-search-suggestions">
+                            <li>аропдлж</li>
+                            <li>Композитна арматура</li>
+                        </ul> -->
+
+								<form action="" method="get">
+									<input type="text" name="5" class="search-input" placeholder="Пошук товару">
+									<input type="hidden" name="post_type" value="product">
+									<button type="submit"></button>
+								</form>
+							</li>
+
+							<li>
+								<a href="account-page.html" class="menu__details--link">
+									<img src="img/svg/profile.svg" alt="Профіль">
+								</a>
+							</li>
+
+							<li>
+								<a href="basket.html" class="menu__details--link menu__details--basket" data-count="0">
+									<img src="img/basket.webp" alt="basket"> <span class="counter"></span>
+								</a>
+							</li>
+						</ul>
+
+						<ul class="menu__list">
+							<li class="close-burger">&times;</li>
+
+							<li class="menu__item">
+								<a href="index.html" class="menu__link">Головна</a>
+							</li>
+
+							<li class="menu__item">
+								<a href="catalog-page.html" class="menu__link menu__link-list">
+									Товари
+									<img src="img/svg/arrow-menu.svg" alt="arrow" class="arrow-black">
+									<img src="img/svg/arrow-white01.svg" alt="arrow" class="arrow-white">
+								</a>
+								<div class="menu__dropdown">
+									<a href="catalog-page.html">Композитна арматура</a>
+									<a href="catalog-page.html">Опори для рослин</a>
+									<a href="catalog-page.html">Композитна сітка</a>
+									<a href="catalog-page.html">Дуги для парників</a>
+									<a href="catalog-page.html">Фіксатори</a>
+								</div>
+							</li>
+
+							<li class="menu__item">
+								<a href="about-page.html" class="menu__link">Про нас</a>
+							</li>
+
+							<li class="menu__item">
+								<a href="contacts-page.html" class="menu__link">Контакти</a>
+							</li>
+
+							<li class="menu__item">
+								<a href="#!" class="menu__link">Доставка та оплата</a>
+							</li>
+
+							<li class="menu__item">
+								<a href="#!" class="menu__link">Документи</a>
+							</li>
+
+							<li class="menu__item">
+								<a href="#!" class="menu__link">Портфоліо</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</header>
+
+		<div class="wrapper-container">
+			<div class="card">
+				<div class="card__container">
+
+					<!-- Breadcrumbs -->
+
+					<nav aria-label="breadcrumbs" class="rank-math-breadcrumb">
+						<p>
+							<a href="https://polyex.cat.pp.ua">Головна</a>
+							<span class="separator"> <img src="img/svg/arrow-menu.svg" alt="decor"> </span>
+							<a href="https://polyex.cat.pp.ua/product-category/dugy-dlya-parnykiv/">Каталог
+								товарів</a>
+							<span class="separator"> <img src="img/svg/arrow-menu.svg" alt="decor"> </span>
+							<span class="last">Композитна
+								арматура натуральна, 4 мм</span>
+						</p>
+					</nav>
+
+					<!-- Content -->
+
+					<div class="card__blocks">
+						<!-- Перща група -->
+						<div class="card__blocks-left">
+							<div class="card__info-top card__info-top-block">
+								<h2>Композитна склопластикова арматура 6 мм</h2>
+
+								<div class="card__info-availability">
+									<div class="product-availability">
+										<img src="img/card/check-green.svg" alt="availability">
+										<p class="in-stock">У наявності</p>
+									</div>
+
+									<div class="card__info-rating">
+										<span class="article-none">Артикул: 768688474</span>
+
+										<div class="card__info-stars">
+											<div>
+												<img src="img/card/star-bold.svg" alt="rating">
+												<img src="img/card/star-bold.svg" alt="rating">
+												<img src="img/card/star-bold.svg" alt="rating">
+												<img src="img/card/star-bold.svg" alt="rating">
+												<img src="img/card/star-light.svg" alt="rating">
+											</div>
+											<p>(8 <span>відгуків</span>)</p>
+										</div>
+									</div>
+								</div>
+
+								<span class="article-block">Артикул: 768688474</span>
+
+							</div>
+
+							<div class="card-images slider none-mobile">
+								<div class="card-images__info">
+									<p class="green-bg">Супер ціна</p>
+									<p class="red-bg">Знижка</p>
+								</div>
+
+								<div class="card__img slides">
+									<div class="slide">
+										<img src="img/catalog/01.webp" alt="product">
+									</div>
+
+									<div class="slide">
+										<img src="img/catalog/01.webp" alt="product">
+									</div>
+
+									<div class="slide">
+										<img src="img/catalog/01.webp" alt="product">
+									</div>
+
+									<div class="slide">
+										<img src="img/catalog/01.webp" alt="product">
+									</div>
+
+									<div class="slide">
+										<img src="img/catalog/01.webp" alt="product">
+									</div>
+								</div>
+
+								<button class="prev">&#10094;</button>
+								<button class="next">&#10095;</button>
+								<div class="dots"></div>
+							</div>
+
+							<!--  -->
+
+							<div class="card-images slider block-mobile">
+								<div class="card-images__info">
+									<p class="green-bg">Супер ціна</p>
+									<p class="red-bg">Знижка</p>
+								</div>
+
+								<div class="card__img slides">
+									<div class="slide">
+										<img src="img/catalog/01.webp" alt="product">
+									</div>
+
+									<div class="slide">
+										<img src="img/catalog/01.webp" alt="product">
+									</div>
+
+									<div class="slide">
+										<img src="img/catalog/01.webp" alt="product">
+									</div>
+
+									<div class="slide">
+										<img src="img/catalog/01.webp" alt="product">
+									</div>
+
+									<div class="slide">
+										<img src="img/catalog/01.webp" alt="product">
+									</div>
+								</div>
+
+								<button class="prev">&#10094;</button>
+								<button class="next">&#10095;</button>
+								<div class="dots"></div>
+							</div>
+
+							<div class="card__description card__description-none">
+								<div class="card__description-item">
+									<div class="card__description-header">
+										<h3>
+											Технічні характеристики:
+										</h3>
+										<span class="card__toggle"></span>
+									</div>
+
+									<div class="card__description-content characteristics">
+										<dl class="characteristics__list">
+											<div class="characteristics__item">
+												<div class="characteristics__key">Матеріал</div>
+												<div class="characteristics__value">Склопластик</div>
+											</div>
+
+											<div class="characteristics__item">
+												<div class="characteristics__key">Діаметр</div>
+												<div class="characteristics__value">6 мм</div>
+											</div>
+
+											<div class="characteristics__item">
+												<div class="characteristics__key">Порівняне подовження</div>
+												<div class="characteristics__value">2,2%</div>
+											</div>
+
+											<div class="characteristics__item">
+												<div class="characteristics__key">Міцність на розтягнення</div>
+												<div class="characteristics__value">800 МПа</div>
+											</div>
+
+											<div class="characteristics__item">
+												<div class="characteristics__key">Щільність готової продукції</div>
+												<div class="characteristics__value">1900 кг/м³</div>
+											</div>
+
+
+											<div class="characteristics__item">
+												<div class="characteristics__key">Пружність</div>
+												<div class="characteristics__value">Максимально пружна</div>
+											</div>
+
+											<div class="characteristics__item">
+												<div class="characteristics__key">*Ціна вказана за 1 метр погонний</div>
+											</div>
+										</dl>
+									</div>
+								</div>
+
+								<div class="card__description-item">
+									<div class="card__description-header">
+										<h3>
+											Монтаж і зберігання
+										</h3>
+										<span class="card__toggle"></span>
+									</div>
+
+									<div class="card__description-content">
+										<p>
+											Композитна арматура легко монтується завдяки малій вазі та зручності
+											транспортування. Завдяки відсутності металу арматура не піддається корозії.
+
+										</p>
+										<p>
+											<strong>Зберігати слід у сухому місці,</strong> подалі від прямих
+											сонячних
+											променів, щоб уникнути перегріву й зберегти властивості матеріалу.
+										</p>
+									</div>
+								</div>
+
+								<div class="card__description-item">
+									<div class="card__description-header">
+										<h3>
+											Ціна та доступність
+										</h3>
+										<span class="card__toggle"></span>
+									</div>
+
+									<div class="card__description-content">
+										<p>
+											Ми пропонуємо конкурентні ціни та швидку доставку композитної арматури.
+										</p>
+
+										<p>
+											Композитна арматура доступна у стандартних діаметрах (від 6 мм до 12 мм).
+										</p>
+										<strong>
+											Зробимо будь-яку довжину за вашим бажанням.
+										</strong>
+									</div>
+								</div>
+
+								<div class="card__description-item">
+									<div class="card__description-header">
+										<h3>
+											Контактна інформація
+										</h3>
+										<span class="card__toggle"></span>
+									</div>
+
+									<div class="card__description-content">
+										<strong>
+											+380 (50) 640-07-48
+										</strong>
+
+										<p>
+											polyex.sales@gmail.com
+										</p>
+
+										<p>
+											<strong> м. Чернівці</strong> <br> Руська 136
+										</p>
+
+										<div class="footer__social" aria-label="Соціальні мережі">
+											<ul>
+												<li>
+													<a href="https://facebook.com" aria-label="Facebook">
+														<img src="img/main/footer-facebook.svg" alt="Facebook">
+													</a>
+												</li>
+												<li>
+													<a href="https://instagram.com" aria-label="Instagram">
+														<img src="img/main/footer-instagram.svg" alt="Instagram">
+													</a>
+												</li>
+												<li>
+													<a href="viber://chat?number=+123456789" aria-label="Viber">
+														<img src="img/main/footer-viber.svg" alt="Viber">
+													</a>
+												</li>
+												<li>
+													<a href="https://t.me/yourusername" aria-label="Telegram">
+														<img src="img/main/footer-telegram.svg" alt="Telegram">
+													</a>
+												</li>
+											</ul>
+										</div>
+
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<!-- Друга група -->
+
+						<div class="card__blocks-right">
+							<div class="card__info">
+
+								<div class="card__info-top card__info-top-none">
+									<h2>Композитна склопластикова арматура 6 мм</h2>
+
+									<div class="card__info-availability">
+										<div class="product-availability">
+											<img src="img/card/check-green.svg" alt="availability">
+											<p class="in-stock">У наявності</p>
+										</div>
+
+										<div class="card__info-rating">
+											<span>Артикул: 768688474</span>
+
+											<div class="card__info-stars">
+												<div>
+													<img src="img/card/star-bold.svg" alt="rating">
+													<img src="img/card/star-bold.svg" alt="rating">
+													<img src="img/card/star-bold.svg" alt="rating">
+													<img src="img/card/star-bold.svg" alt="rating">
+													<img src="img/card/star-light.svg" alt="rating">
+												</div>
+												<p>(8 <span>відгуків</span>)</p>
+											</div>
+										</div>
+									</div>
+								</div>
+
+								<!-- <div class="card-images slider block-mobile">
+                                    <div class="card-images__info">
+                                        <p class="green-bg">Супер ціна</p>
+                                        <p class="red-bg">Знижка</p>
+                                    </div>
+
+                                    <div class="card__img slides">
+                                        <div class="slide">
+                                            <img src="img/catalog/01.webp" alt="product">
+                                        </div>
+
+                                        <div class="slide">
+                                            <img src="img/catalog/01.webp" alt="product">
+                                        </div>
+
+                                        <div class="slide">
+                                            <img src="img/catalog/01.webp" alt="product">
+                                        </div>
+
+                                        <div class="slide">
+                                            <img src="img/catalog/01.webp" alt="product">
+                                        </div>
+
+                                        <div class="slide">
+                                            <img src="img/catalog/01.webp" alt="product">
+                                        </div>
+                                    </div>
+
+                                    <button class="prev">&#10094;</button>
+                                    <button class="next">&#10095;</button>
+                                    <div class="dots"></div>
+                                </div> -->
+
+								<!--  -->
+
+								<div class="card__info_offerings card__description">
+									<h3 class="card__description-title">Опис:</h3>
+
+									<div class="card__description-top">
+										<p>
+											Композитна склопластикова арматура 6 мм – це легкий та міцний матеріал, який
+											є ідеальним рішенням для різних будівельних проектів, від великих
+											промислових об'єктів до індивідуального житлового будівництва.
+
+										</p>
+
+										<p>
+											Композитна арматура призначена для застосування в бетонних конструкціях
+											замість традиційної сталевої арматури.
+										</p>
+
+										<p>Використання композитної арматури регламентовано ДСТУ-Н Б В 2.6-185:2012</p>
+									</div>
+
+									<div class="card__description-advantages">
+										<div>
+											<strong>Ключові переваги</strong>
+
+											<ul>
+												<li>Легше на 80% за металеву арматуру</li>
+												<li>Не піддається корозії і гниттю</li>
+												<li>Не втрачає властивості при наднизьких температурах</li>
+												<li>Тривалий термін служби. Прогнозована довговічність – не менше 80
+													років.
+												</li>
+											</ul>
+										</div>
+
+										<div>
+											<strong>Унікальні властивості</strong>
+											<p>
+												Композитна арматура має високу міцність на розрив і не проводить
+												електрику,
+												що робить її безпечною для використання в різних умовах.
+											</p>
+										</div>
+									</div>
+								</div>
+
+								<!--  -->
+
+								<div class="card__info_section">
+									<div class="card__section">
+										<h3 class="card__title">Діаметр арматури</h3>
+										<div class="card__options">
+											<button class="card__option active" data-value="6">6
+												мм</button>
+											<button class="card__option" data-value="8">8 мм</button>
+											<button class="card__option" data-value="10">10 мм</button>
+											<button class="card__option" data-value="12">12 мм</button>
+										</div>
+									</div>
+
+									<div class="card__section">
+										<h3 class="card__title">Довжина арматури</h3>
+										<div>
+											<div class="card__options">
+												<button class="card__option active" data-value="50">50
+													м</button>
+												<button class="card__option" data-value="200">200 м</button>
+												<button class="card__option" data-value="250">250 м</button>
+											</div>
+											<p class="card__discount"><span>* Знижка 10%</span> при замовленні понад 100
+												м</p>
+										</div>
+
+									</div>
+
+									<div class="card__info_result">
+										<div class="card__info_last">
+											<h3>Ціна</h3>
+
+											<div class="card__info_last-price">
+
+												<a href="#!" class="calculate-manager">
+													<div class="calculate-manager__img">
+														<img src="img/svg/calculate.svg" alt="">
+													</div>
+
+													<div class="calculate-manager__descript">
+														<h3>Порахувати з менеджером</h3>
+
+														<div>
+															<span class="circle"></span>
+															<p>Завжди онлайн 24/7</p>
+														</div>
+													</div>
+												</a>
+
+												<p class="card__price"><span class="card__price-small">від</span>
+													<span>5,95 грн/м</span>
+												</p>
+
+											</div>
+
+										</div>
+
+										<div class="card__controls">
+											<div class="card__counter">
+												<button class="card__counter-btn card__counter-btn-plus" data-action="increment">
+													<img src="img/catalog/plus.svg" alt="Збільшити кількість">
+												</button>
+												<input type="text" class="card__counter-value" value="1" readonly>
+												<button class="card__counter-btn card__counter-btn-minus" data-action="decrement">
+													<img src="img/catalog/minus.svg" alt="Зменшити кількість">
+												</button>
+											</div>
+											<button class="card__button">Додати до кошику</button>
+										</div>
+									</div>
+									<!--  -->
+								</div>
+
+								<!--  -->
+
+								<div class="card__description card__description-block">
+									<div class="card__description-item">
+										<div class="card__description-header">
+											<h3>
+												Технічні характеристики:
+											</h3>
+											<span class="card__toggle"></span>
+										</div>
+
+										<div class="card__description-content characteristics">
+											<dl class="characteristics__list">
+												<div class="characteristics__item">
+													<div class="characteristics__key">Матеріал</div>
+													<div class="characteristics__value">Склопластик</div>
+												</div>
+
+												<div class="characteristics__item">
+													<div class="characteristics__key">Діаметр</div>
+													<div class="characteristics__value">6 мм</div>
+												</div>
+
+												<div class="characteristics__item">
+													<div class="characteristics__key">Порівняне подовження</div>
+													<div class="characteristics__value">2,2%</div>
+												</div>
+
+												<div class="characteristics__item">
+													<div class="characteristics__key">Міцність на розтягнення</div>
+													<div class="characteristics__value">800 МПа</div>
+												</div>
+
+												<div class="characteristics__item">
+													<div class="characteristics__key">Щільність готової продукції</div>
+													<div class="characteristics__value">1900 кг/м³</div>
+												</div>
+
+
+												<div class="characteristics__item">
+													<div class="characteristics__key">Пружність</div>
+													<div class="characteristics__value">Максимально пружна</div>
+												</div>
+
+												<div class="characteristics__item">
+													<div class="characteristics__key">*Ціна вказана за 1 метр погонний
+													</div>
+												</div>
+											</dl>
+										</div>
+									</div>
+
+									<div class="card__description-item">
+										<div class="card__description-header">
+											<h3>
+												Монтаж і зберігання
+											</h3>
+											<span class="card__toggle"></span>
+										</div>
+
+										<div class="card__description-content">
+											<p>
+												Композитна арматура легко монтується завдяки малій вазі та зручності
+												транспортування. Завдяки відсутності металу арматура не піддається
+												корозії.
+
+											</p>
+											<p>
+												<span class="bold">Зберігати слід у сухому місці,</span> подалі від
+												прямих
+												сонячних
+												променів, щоб уникнути перегріву й зберегти властивості матеріалу.
+											</p>
+										</div>
+									</div>
+
+									<div class="card__description-item">
+										<div class="card__description-header">
+											<h3>
+												Ціна та доступність
+											</h3>
+											<span class="card__toggle"></span>
+										</div>
+
+										<div class="card__description-content">
+											<p>
+												Ми пропонуємо конкурентні ціни та швидку доставку композитної арматури.
+											</p>
+
+											<p>
+												Композитна арматура доступна у стандартних діаметрах (від 6 мм до 12
+												мм).
+											</p>
+											<p class="bold">
+												Зробимо будь-яку довжину за вашим бажанням.
+											</p>
+										</div>
+									</div>
+
+									<div class="card__description-item">
+										<div class="card__description-header">
+											<h3>
+												Контактна інформація
+											</h3>
+											<span class="card__toggle"></span>
+										</div>
+
+										<div class="card__description-content">
+											<p class="bold">
+												+380 (50) 640-07-48
+											</p>
+
+											<p>
+												polyex.sales@gmail.com
+											</p>
+
+											<p>
+												<span class="bold"> м. Чернівці</span> <br> Руська 136
+											</p>
+
+											<div class="footer__social" aria-label="Соціальні мережі">
+												<ul>
+													<li>
+														<a href="https://facebook.com" aria-label="Facebook">
+															<img src="img/main/footer-facebook.svg" alt="Facebook">
+														</a>
+													</li>
+													<li>
+														<a href="https://instagram.com" aria-label="Instagram">
+															<img src="img/main/footer-instagram.svg" alt="Instagram">
+														</a>
+													</li>
+													<li>
+														<a href="viber://chat?number=+123456789" aria-label="Viber">
+															<img src="img/main/footer-viber.svg" alt="Viber">
+														</a>
+													</li>
+													<li>
+														<a href="https://t.me/yourusername" aria-label="Telegram">
+															<img src="img/main/footer-telegram.svg" alt="Telegram">
+														</a>
+													</li>
+												</ul>
+											</div>
+
+										</div>
+									</div>
+								</div>
+
+								<!--  -->
+
+								<div class="feedback">
+
+									<div class="goods-slider bg-grey">
+										<div class="goods-slider__top">
+											<h2>Супутні товари</h2>
+
+											<div class="goods-slider__btns">
+												<button class="btn btn-prev">←</button>
+												<button class="btn btn-next active">→</button>
+											</div>
+										</div>
+
+										<!--  -->
+
+										<div class="goods-slider__blocks">
+											<div class="content__block">
+												<a href="card-page.html">
+													<img src="img/catalog/01.webp" class="added-img" alt="product">
+
+													<h3>Композитна арматура склопластикова, 6 мм</h3>
+												</a>
+												<div class="content__below">
+													<div class="price">
+														<div class="price-old">5.2 грн.м/пог&nbsp;</div>
+														<div class="price-new">4.2 грн.м/пог</div>
+													</div>
+
+													<a href="#!" class="content__below-basket">
+														<img src="img/svg/basket-product-general.svg" alt="Додати в кошик">
+													</a>
+												</div>
+											</div>
+
+											<div class="content__block">
+												<a href="card-page.html">
+													<img src="img/catalog/01.webp" class="added-img" alt="product">
+
+													<h3>Композитна арматура склопластикова, 6 мм</h3>
+												</a>
+												<div class="content__below">
+													<div class="price">
+														<div class="price-old">5.2 грн.м/пог&nbsp;</div>
+														<div class="price-new">4.2 грн.м/пог</div>
+													</div>
+
+													<a href="#!" class="content__below-basket">
+														<img src="img/svg/basket-product-general.svg" alt="Додати в кошик">
+													</a>
+												</div>
+											</div>
+
+											<div class="content__block">
+												<a href="card-page.html">
+													<img src="img/catalog/01.webp" class="added-img" alt="product">
+
+													<h3>Композитна арматура склопластикова, 6 мм</h3>
+												</a>
+												<div class="content__below">
+													<div class="price">
+														<div class="price-old">5.2 грн.м/пог&nbsp;</div>
+														<div class="price-new">4.2 грн.м/пог</div>
+													</div>
+
+													<a href="#!" class="content__below-basket">
+														<img src="img/svg/basket-product-general.svg" alt="Додати в кошик">
+													</a>
+												</div>
+											</div>
+
+											<div class="content__block">
+												<a href="card-page.html">
+													<img src="img/catalog/01.webp" class="added-img" alt="product">
+
+													<h3>Композитна арматура склопластикова, 6 мм</h3>
+												</a>
+												<div class="content__below">
+													<div class="price">
+														<div class="price-old">5.2 грн.м/пог&nbsp;</div>
+														<div class="price-new">4.2 грн.м/пог</div>
+													</div>
+
+													<a href="#!" class="content__below-basket">
+														<img src="img/svg/basket-product-general.svg" alt="Додати в кошик">
+													</a>
+												</div>
+											</div>
+
+											<div class="content__block">
+												<a href="card-page.html">
+													<img src="img/catalog/01.webp" class="added-img" alt="product">
+
+													<h3>Композитна арматура склопластикова, 6 мм</h3>
+												</a>
+												<div class="content__below">
+													<div class="price">
+														<div class="price-old">5.2 грн.м/пог&nbsp;</div>
+														<div class="price-new">4.2 грн.м/пог</div>
+													</div>
+
+													<a href="#!" class="content__below-basket">
+														<img src="img/svg/basket-product-general.svg" alt="Додати в кошик">
+													</a>
+												</div>
+											</div>
+										</div>
+									</div>
+
+									<div class="goods-slider bg-border">
+										<div class="goods-slider__top">
+											<h2>Акції та знижки</h2>
+
+											<div class="goods-slider__btns">
+												<button class="btn btn-prev">←</button>
+												<button class="btn btn-next active">→</button>
+											</div>
+										</div>
+
+										<!--  -->
+
+										<div class="goods-slider__blocks">
+											<div class="content__block">
+												<a href="card-page.html">
+													<img src="img/catalog/01.webp" class="added-img" alt="product">
+
+													<h3>Композитна арматура склопластикова, 6 мм</h3>
+												</a>
+												<div class="content__below">
+													<div class="price">
+														<div class="price-old">5.2 грн.м/пог&nbsp;</div>
+														<div class="price-new">4.2 грн.м/пог</div>
+													</div>
+
+													<a href="#!" class="content__below-basket">
+														<img src="img/svg/basket-product-general.svg" alt="Додати в кошик">
+													</a>
+												</div>
+											</div>
+
+											<div class="content__block">
+												<a href="card-page.html">
+													<img src="img/catalog/01.webp" class="added-img" alt="product">
+
+													<h3>Композитна арматура склопластикова, 6 мм</h3>
+												</a>
+												<div class="content__below">
+													<div class="price">
+														<div class="price-old">5.2 грн.м/пог&nbsp;</div>
+														<div class="price-new">4.2 грн.м/пог</div>
+													</div>
+
+													<a href="#!" class="content__below-basket">
+														<img src="img/svg/basket-product-general.svg" alt="Додати в кошик">
+													</a>
+												</div>
+											</div>
+
+											<div class="content__block">
+												<a href="card-page.html">
+													<img src="img/catalog/01.webp" class="added-img" alt="product">
+
+													<h3>Композитна арматура склопластикова, 6 мм</h3>
+												</a>
+												<div class="content__below">
+													<div class="price">
+														<div class="price-old">5.2 грн.м/пог&nbsp;</div>
+														<div class="price-new">4.2 грн.м/пог</div>
+													</div>
+
+													<a href="#!" class="content__below-basket">
+														<img src="img/svg/basket-product-general.svg" alt="Додати в кошик">
+													</a>
+												</div>
+											</div>
+
+											<div class="content__block">
+												<a href="card-page.html">
+													<img src="img/catalog/01.webp" class="added-img" alt="product">
+
+													<h3>Композитна арматура склопластикова, 6 мм</h3>
+												</a>
+												<div class="content__below">
+													<div class="price">
+														<div class="price-old">5.2 грн.м/пог&nbsp;</div>
+														<div class="price-new">4.2 грн.м/пог</div>
+													</div>
+
+													<a href="#!" class="content__below-basket">
+														<img src="img/svg/basket-product-general.svg" alt="Додати в кошик">
+													</a>
+												</div>
+											</div>
+
+											<div class="content__block">
+												<a href="card-page.html">
+													<img src="img/catalog/01.webp" class="added-img" alt="product">
+
+													<h3>Композитна арматура склопластикова, 6 мм</h3>
+												</a>
+												<div class="content__below">
+													<div class="price">
+														<div class="price-old">5.2 грн.м/пог&nbsp;</div>
+														<div class="price-new">4.2 грн.м/пог</div>
+													</div>
+
+													<a href="#!" class="content__below-basket">
+														<img src="img/svg/basket-product-general.svg" alt="Додати в кошик">
+													</a>
+												</div>
+											</div>
+										</div>
+									</div>
+
+									<!-- <div class="feedback__form">
+                                    <div class="feedback__form-header">
+                                        <h2>Залишити відгук про товар</h2>
+
+                                        <a href="#!" class="profile">
+                                            <img src="img/card/user.svg" alt="user">
+                                            <p>Увійти</p>
+                                        </a>
+                                    </div>
+
+                                    <div class="feedback__form-content">
+                                        <div class="feedback__form-input">
+                                            <input type="text" id="name" placeholder="Ім’я" required>
+                                            <input type="email" id="email" placeholder="E-mail" required>
+                                        </div>
+                                        <textarea id="feedback" placeholder="Ваш відгук" required></textarea>
+
+                                        <div class="feedback__form-bellow">
+                                            <div class="feedback__form-rating">
+                                                <p>Оцініть товар:</p>
+                                                <div class="feedback__form-stars">
+                                                    <img src="img/card/star-light.svg" class="star-icon"
+                                                        data-index="1" alt="">
+                                                    <img src="img/card/star-light.svg" class="star-icon"
+                                                        data-index="2" alt="">
+                                                    <img src="img/card/star-light.svg" class="star-icon"
+                                                        data-index="3" alt="">
+                                                    <img src="img/card/star-light.svg" class="star-icon"
+                                                        data-index="4" alt="">
+                                                    <img src="img/card/star-light.svg" class="star-icon"
+                                                        data-index="5" alt="">
+                                                </div>
+                                            </div>
+                                            <button class="feedback__form-btn" type="submit">Купити</button>
+                                        </div>
+                                    </div>
+
+                                </div> -->
+
+									<div class="feedback__review">
+										<div class="feedback__review-header">
+											<h2>Відгуки про товар</h2>
+										</div>
+
+										<div class="feedback__review-contents">
+											<div class="feedback__review-content">
+												<div class="feedback__review-block">
+													<div class="feedback__review-left">
+														<div class="feedback__review-name">
+															<h3 class="reviews__name">Сергій</h3>
+															<span class="rating">
+																<img src="img/card/star-bold.svg" alt="">
+																<img src="img/card/star-bold.svg" alt="">
+																<img src="img/card/star-bold.svg" alt="">
+																<img src="img/card/star-bold.svg" alt="">
+																<img src="img/card/star-bold.svg" alt="">
+															</span>
+														</div>
+
+														<div class="feedback__review-below">
+															<p class="city">м. Київ</p>
+															<span class="data">14.09.2024</span>
+														</div>
+													</div>
+
+													<div class="feedback__review-descript">
+														<p>
+															Замовляли опори для рослин, все прийшло вчасно, товар
+															якісний!
+														</p>
+													</div>
+												</div>
+
+												<div class="feedback__review-block">
+													<div class="feedback__review-left">
+														<div class="feedback__review-name">
+															<h3 class="reviews__name">Антонина Г.</h3>
+															<span class="rating">
+																<img src="img/card/star-bold.svg" alt="rating">
+																<img src="img/card/star-bold.svg" alt="rating">
+																<img src="img/card/star-bold.svg" alt="rating">
+																<img src="img/card/star-bold.svg" alt="rating">
+																<img src="img/card/star-bold.svg" alt="rating">
+															</span>
+														</div>
+
+														<div class="feedback__review-below">
+															<p class="city">м. Черкаси</p>
+															<span class="data">24.05.2024</span>
+														</div>
+													</div>
+
+													<div class="feedback__review-descript">
+														<p> Приємна менеджер уточнює всі технічні моменти в телефонній
+															розмові. Доставка продукції відбувається своєчасно.
+														</p>
+
+														<p>Рекомендую - замовляйте, дуже якісний товар!</p>
+													</div>
+												</div>
+
+
+												<div class="feedback__review-block">
+													<div class="feedback__review-left">
+														<div class="feedback__review-name">
+															<h3 class="reviews__name">Євгенія</h3>
+															<span class="rating">
+																<img src="img/card/star-bold.svg" alt="rating">
+																<img src="img/card/star-bold.svg" alt="rating">
+																<img src="img/card/star-bold.svg" alt="rating">
+																<img src="img/card/star-bold.svg" alt="rating">
+																<img src="img/card/star-bold.svg" alt="rating">
+															</span>
+														</div>
+
+														<div class="feedback__review-below">
+															<p class="city">м. Одеса</p>
+															<span class="data">07.10.2024</span>
+														</div>
+													</div>
+
+													<div class="feedback__review-descript">
+														<p>
+															Дуже задоволена товаром. Встигнули вже перевірити . Все
+															чудово!
+														</p>
+													</div>
+												</div>
+											</div>
+
+										</div>
+
+
+										<div class="pagination">
+											<ul class="pagination__list">
+												<li>
+													<a href="#!" class="prev">←</a>
+												</li>
+												<li class="active">
+													<a href="#!">1</a>
+												</li>
+
+												<li>
+													<a href="#!">2</a>
+												</li>
+
+												<li>
+													<a href="#!">3</a>
+												</li>
+
+												<li>
+													<a href="#!">4</a>
+												</li>
+
+												<li>
+													<a href="#!">5</a>
+												</li>
+
+												<li>
+													<a href="#!">...</a>
+												</li>
+
+												<li>
+													<a href="#!">12</a>
+												</li>
+
+												<li>
+													<a href="#!" class="next">→</a>
+												</li>
+											</ul>
+										</div>
+
+
+										<!-- <button class="feedback__review-more">Показати ще</button> -->
+									</div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+
+					<!--  -->
+					<button class="scroll-to-top">
+						↑
+					</button>
+				</div>
+			</div>
+		</div>
+
+		<footer class="footer" id="contact">
+			<div class="footer__container">
+				<a href="#!" class="footer__top">
+					<img class="footer__logo" src="img/logo.webp" alt="logo">
+				</a>
+				<div class="footer__blocks">
+					<div class="footer__menu">
+						<h3>Меню:</h3>
+
+						<div class="footer__menu-wrap">
+							<ul class="footer__menu-list">
+								<li class="footer__menu-item">
+									<a href="index.html">Головна</a>
+								</li>
+
+								<li class="footer__menu-item">
+									<a href="catalog-page.html">Товари</a>
+								</li>
+
+								<li class="footer__menu-item">
+									<a href="about-page.html">Про нас</a>
+								</li>
+
+								<li class="footer__menu-item">
+									<a href="contacts-page.html">Контакти</a>
+								</li>
+							</ul>
+
+							<ul>
+								<li>
+									<a href="#!">Доставка та оплата</a>
+								</li>
+
+								<li>
+									<a href="#!">Документи</a>
+								</li>
+
+								<li>
+									<a href="#!">Портфоліо</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+
+					<div class="footer__documentation">
+						<h3>Документація:</h3>
+
+						<ul>
+							<li>
+								<a href="privacy-policy.html">Політика конфіденційності</a>
+							</li>
+
+							<li>
+								<a href="#!">Умови використання</a>
+							</li>
+
+							<li>
+								<a href="#!">© 2024 ТОВ "Поліекс Україна". <br> Всі права захищені.</a>
+							</li>
+						</ul>
+					</div>
+
+					<div class="footer__contacts">
+						<h3>Контактна інформація:</h3>
+						<ul>
+							<li>
+								<a href="#!" class="bold">+380 (50) 640-07-48</a>
+							</li>
+
+							<li>
+								<a href="#!">polyex.sales@gmail.com</a>
+							</li>
+
+							<li>
+								<a href="#!"><span class="bold">м. Чернівці </span><br> Руська 136</a>
+							</li>
+						</ul>
+
+						<div class="footer__social" aria-label="Соціальні мережі">
+							<ul>
+								<li>
+									<a href="https://facebook.com" aria-label="Facebook">
+										<img src="img/main/footer-facebook.svg" alt="Facebook">
+									</a>
+								</li>
+								<li>
+									<a href="https://instagram.com" aria-label="Instagram">
+										<img src="img/main/footer-instagram.svg" alt="Instagram">
+									</a>
+								</li>
+								<li>
+									<a href="viber://chat?number=+123456789" aria-label="Viber">
+										<img src="img/main/footer-viber.svg" alt="Viber">
+									</a>
+								</li>
+								<li>
+									<a href="https://t.me/yourusername" aria-label="Telegram">
+										<img src="img/main/footer-telegram.svg" alt="Telegram">
+									</a>
+								</li>
+							</ul>
+						</div>
+
+
+					</div>
+				</div>
+			</div>
+		</footer>
+	</div>
+
+	<script src="js/app.min.js?_v=20250409003912"></script>
+</body>
+
+</html>

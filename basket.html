@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+	<title>Кошик</title>
+	<meta charset="UTF-8">
+	<meta name="format-detection" content="telephone=no">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="./css/style.min.css?_v=20250409003912">
+</head>
+
+<body>
+
+
+	<div class="wrapper">
+		<header class="header">
+			<div class="header__container">
+				<div class="header__blocks">
+					<div class="header__top">
+						<p class="header__top-descript">Безкоштовна доставка від 3 000 грн</p>
+
+						<div class="header__contact-info">
+							<div class="header__phone">
+								<img src="img/phone.svg" class="white-phone" alt="phone">
+								<img src="img/phone-black.svg" class="black-phone" alt="phone">
+								<a href="tel:+380504203925">+380 (50) 420 39 25</a>
+							</div>
+
+							<div class="header__email">
+								<img src="img/mail.svg" alt="mail">
+								<a href="mailto:example@example.com">example@example.com</a>
+							</div>
+						</div>
+					</div>
+
+					<div class="header__middle">
+						<a href="index.html" class="header__middle-logo">
+							<img src="img/logo.webp" alt="logo">
+						</a>
+
+						<div class="header__search">
+							<input type="text" class="search-input" placeholder="Пошук товару" id="header-search-input">
+							<button class="header__search-button">
+								<img src="img/svg/search.svg" alt="Search" class="search-icon search-black">
+								<img src="img/svg/search-white.svg" alt="Search" class="search-icon search-white">
+							</button>
+
+							<ul class="search-suggestions" id="header-search-suggestions">
+								<li>аропдлж</li>
+								<li>Композитна арматура</li>
+							</ul>
+
+
+						</div>
+
+						<div class="overlay3"></div>
+
+						<ul class="header__details">
+							<li class="header__details-item">
+								<a href="account-page.html" class="header__details-link">
+									<img src="img/svg/profile.svg" alt="profile">
+									<p>Вхід / Реєстрація</p>
+								</a>
+
+								<a href="basket.html" class="header__details-link header__details-basket" data-count="0">
+									<img src="img/svg/basket-black.svg" alt="basket">
+									<span class="counter"></span>
+									<p>Кошик</p>
+								</a>
+							</li>
+						</ul>
+					</div>
+
+					<div class="header__menu menu">
+
+						<ul class="menu__list-phone">
+							<li class="burger-menu">
+								<img src="img/main/burger-menu.svg" alt="Меню">
+							</li>
+
+							<li class="menu__search">
+								<input type="text" class="menu-search__input" placeholder="Пошук товару" id="menu-search-input">
+								<button class="menu__search-button">
+									<img src="img/svg/search.svg" alt="Пошук" class="menu-search__icon">
+								</button>
+
+								<!-- <ul class="search-suggestions-mobile" id="menu-search-suggestions">
+                            <li>аропдлж</li>
+                            <li>Композитна арматура</li>
+                        </ul> -->
+
+								<form action="" method="get">
+									<input type="text" name="5" class="search-input" placeholder="Пошук товару">
+									<input type="hidden" name="post_type" value="product">
+									<button type="submit"></button>
+								</form>
+							</li>
+
+							<li>
+								<a href="account-page.html" class="menu__details--link">
+									<img src="img/svg/profile.svg" alt="Профіль">
+								</a>
+							</li>
+
+							<li>
+								<a href="basket.html" class="menu__details--link menu__details--basket" data-count="0">
+									<img src="img/basket.webp" alt="basket"> <span class="counter"></span>
+								</a>
+							</li>
+						</ul>
+
+						<ul class="menu__list">
+							<li class="close-burger">&times;</li>
+
+							<li class="menu__item">
+								<a href="index.html" class="menu__link">Головна</a>
+							</li>
+
+							<li class="menu__item">
+								<a href="catalog-page.html" class="menu__link menu__link-list">
+									Товари
+									<img src="img/svg/arrow-menu.svg" alt="arrow" class="arrow-black">
+									<img src="img/svg/arrow-white01.svg" alt="arrow" class="arrow-white">
+								</a>
+								<div class="menu__dropdown">
+									<a href="catalog-page.html">Композитна арматура</a>
+									<a href="catalog-page.html">Опори для рослин</a>
+									<a href="catalog-page.html">Композитна сітка</a>
+									<a href="catalog-page.html">Дуги для парників</a>
+									<a href="catalog-page.html">Фіксатори</a>
+								</div>
+							</li>
+
+							<li class="menu__item">
+								<a href="about-page.html" class="menu__link">Про нас</a>
+							</li>
+
+							<li class="menu__item">
+								<a href="contacts-page.html" class="menu__link">Контакти</a>
+							</li>
+
+							<li class="menu__item">
+								<a href="#!" class="menu__link">Доставка та оплата</a>
+							</li>
+
+							<li class="menu__item">
+								<a href="#!" class="menu__link">Документи</a>
+							</li>
+
+							<li class="menu__item">
+								<a href="#!" class="menu__link">Портфоліо</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</header>
+
+		<div class="wrapper-container">
+			<section class="basket">
+				<div class="basket__container">
+					<!-- Breadcrumbs -->
+
+					<!-- <nav class="breadcrumbs" aria-label="Breadcrumb">
+                        <ul class="breadcrumbs__list">
+
+                            <li class="breadcrumbs__item">
+                                <span class="breadcrumbs__current" aria-current="page">
+                                    <a href="index.html">Головна</a>
+                                </span>
+                            </li>
+
+                            <li class="breadcrumbs__item arrow-decor">
+                                <img src="img/svg/arrow-menu.svg" alt="decor">
+                            </li>
+
+                            <li class="breadcrumbs__item">
+                                <span class="breadcrumbs__current active__current" aria-current="page">Кошик</span>
+                            </li>
+                        </ul>
+                    </nav> -->
+
+
+
+					<nav aria-label="breadcrumbs" class="rank-math-breadcrumb">
+						<p>
+							<a href="https://polyex.cat.pp.ua">Головна</a>
+							<!-- <span class="separator"> <img src="img/svg/arrow-menu.svg" alt="decor"> </span>
+                            <a href="https://polyex.cat.pp.ua/product-category/dugy-dlya-parnykiv/">Каталог
+                                товарів</a> -->
+							<span class="separator"> <img src="img/svg/arrow-menu.svg" alt="decor"> </span>
+							<span class="last">Кошик</span>
+						</p>
+					</nav>
+
+					<!--  -->
+					<div class="basket__top">
+						<h2 class="title">Кошик</h2>
+						<div class="basket__top-info">
+							<p class="basket__top-result">У кошику <span>2 товари</span> на суму <span>365 грн</span>
+							</p>
+
+							<div class="basket__top-details">
+								<a href="index.html" class="return-menu">
+									<p>Повернутись до меню</p>
+									<img class="arrow-basket" src="img/svg/arrow-line-orange.svg" alt="arrow">
+								</a>
+
+								<a href="index.html" class="remove-basket">
+									<p>Очистити кошик</p>
+									<img src="img/svg/basket-close.svg" alt="close">
+								</a>
+							</div>
+						</div>
+					</div>
+
+					<div class="basket-card">
+						<div class="basket-card__header">
+							<span class="basket-card__title">Найменування товару</span>
+							<span class="basket-card__quantity">Кількість</span>
+							<span class="basket-card__sum">Сума</span>
+						</div>
+
+						<div class="basket-card__list">
+							<div class="basket-card__item" data-length="50">
+								<div class="basket-card__item-wrap">
+									<div class="basket-card__product-img">
+										<img src="img/card/01.webp" alt="product">
+									</div>
+
+									<div class="basket-card__details">
+										<div>
+											<h3 class="basket-card__details-name">Композитна склопластикова арматура 6
+												мм
+											</h3>
+											<div class="basket-card__details-info">
+												<p class="basket-card__details-price">Ціна: <span class="bold">до 5.95
+														грн.м/пог</span></p>
+												<p class="basket-card__details-diameter">Діаметр: <span class="bold">6
+														мм</span>
+												</p>
+												<p class="basket-card__details-length">Довжина: <span class="bold">50
+														м</span>
+												</p>
+											</div>
+										</div>
+
+										<div class="basket-card__details-wrap">
+											<p class="basket-card__details-article">Артикул: <span>48952746</span></p>
+											<div class="basket-card__details-reviews">
+												<span class="rating">
+													<img src="img/card/star-bold.svg" alt="rating">
+													<img src="img/card/star-bold.svg" alt="rating">
+													<img src="img/card/star-bold.svg" alt="rating">
+													<img src="img/card/star-light.svg" alt="rating">
+													<img src="img/card/star-light.svg" alt="rating">
+												</span>
+
+												<a href="#!">(8 <span>відгуків</span>)</a>
+											</div>
+										</div>
+									</div>
+								</div>
+
+								<div class="basket-card__controls">
+									<button class="basket-card__btn basket-card__btn--increase">
+										<img src="img/catalog/plus.svg" alt="plus">
+									</button>
+									<span class="basket-card__count">1</span>
+									<button class="basket-card__btn basket-card__btn--decrease">
+										<img src="img/catalog/minus.svg" alt="minus">
+									</button>
+								</div>
+
+								<div class="basket-card__price-wrapper">
+									<span class="basket-card__price">297.50₴</span>
+								</div>
+
+								<button class="basket-card__delete"><img src="img/svg/delete-icon.svg" alt="delete"></button>
+							</div>
+
+							<div class="basket-card__item" data-length="50">
+								<div class="basket-card__item-wrap">
+									<div class="basket-card__product-img">
+										<img src="img/card/01.webp" alt="product">
+									</div>
+
+									<div class="basket-card__details">
+										<div>
+											<h3 class="basket-card__details-name">Композитна склопластикова арматура 6
+												мм
+											</h3>
+											<div class="basket-card__details-info">
+												<p class="basket-card__details-price">Ціна: <span class="bold">до 5.95
+														грн.м/пог</span></p>
+												<p class="basket-card__details-diameter">Діаметр: <span class="bold">6
+														мм</span>
+												</p>
+												<p class="basket-card__details-length">Довжина: <span class="bold">50
+														м</span>
+												</p>
+											</div>
+										</div>
+
+										<div class="basket-card__details-wrap">
+											<p class="basket-card__details-article">Артикул: <span>48952746</span></p>
+											<div class="basket-card__details-reviews">
+												<span class="rating">
+													<img src="img/card/star-bold.svg" alt="rating">
+													<img src="img/card/star-bold.svg" alt="rating">
+													<img src="img/card/star-bold.svg" alt="rating">
+													<img src="img/card/star-light.svg" alt="rating">
+													<img src="img/card/star-light.svg" alt="rating">
+												</span>
+
+												<a href="#!">(8 <span>відгуків</span>)</a>
+											</div>
+										</div>
+									</div>
+								</div>
+
+								<div class="basket-card__controls">
+									<button class="basket-card__btn basket-card__btn--increase">
+										<img src="img/catalog/plus.svg" alt="plus">
+									</button>
+									<span class="basket-card__count">1</span>
+									<button class="basket-card__btn basket-card__btn--decrease">
+										<img src="img/catalog/minus.svg" alt="minus">
+									</button>
+								</div>
+
+								<div class="basket-card__price-wrapper">
+									<div class="discount-banner">
+										<p class="old-price">595.00₴</p>
+										<span>-10%</span>
+									</div>
+									<span class="basket-card__price">535.50₴</span>
+								</div>
+
+								<button class="basket-card__delete"><img src="img/svg/delete-icon.svg" alt="delete"></button>
+							</div>
+						</div>
+					</div>
+
+					<div class="basket-card__bellow">
+						<div class="basket-card__bellow-checkbox">
+							<label for="checkbox">
+								<input type="checkbox" class="basket-card__bellow-input" id="checkbox" name="call" value="call">
+								<span class="basket-card__bellow-box"></span>
+								<!-- Зателефонувати мені -->
+							</label>
+
+							<label for="checkbox2">
+								<input type="checkbox" class="basket-card__bellow-input" id="checkbox2" name="diameter" value="">
+								<span class="basket-card__bellow-box"></span>
+								<!-- Не передзвонювати мені -->
+							</label>
+						</div>
+
+
+						<div class="basket-card__bellow-info">
+							<div class="basket-card__bellow-total">
+								<p>Знижка: <span class="basket-card__bellow-discount">59,5 грн</span></p>
+
+								<div>Загалом: <span class="basket-card__bellow-full">833 грн</span></div>
+							</div>
+
+							<a href="order-page.html" class="basket-card__bellow-btn">
+								Оформити замовлення
+							</a>
+						</div>
+					</div>
+
+
+					<!--  -->
+					<button class="scroll-to-top">
+						↑
+					</button>
+
+				</div>
+			</section>
+		</div>
+
+		<footer class="footer" id="contact">
+			<div class="footer__container">
+				<a href="#!" class="footer__top">
+					<img class="footer__logo" src="img/logo.webp" alt="logo">
+				</a>
+				<div class="footer__blocks">
+					<div class="footer__menu">
+						<h3>Меню:</h3>
+
+						<div class="footer__menu-wrap">
+							<ul class="footer__menu-list">
+								<li class="footer__menu-item">
+									<a href="index.html">Головна</a>
+								</li>
+
+								<li class="footer__menu-item">
+									<a href="catalog-page.html">Товари</a>
+								</li>
+
+								<li class="footer__menu-item">
+									<a href="about-page.html">Про нас</a>
+								</li>
+
+								<li class="footer__menu-item">
+									<a href="contacts-page.html">Контакти</a>
+								</li>
+							</ul>
+
+							<ul>
+								<li>
+									<a href="#!">Доставка та оплата</a>
+								</li>
+
+								<li>
+									<a href="#!">Документи</a>
+								</li>
+
+								<li>
+									<a href="#!">Портфоліо</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+
+					<div class="footer__documentation">
+						<h3>Документація:</h3>
+
+						<ul>
+							<li>
+								<a href="privacy-policy.html">Політика конфіденційності</a>
+							</li>
+
+							<li>
+								<a href="#!">Умови використання</a>
+							</li>
+
+							<li>
+								<a href="#!">© 2024 ТОВ "Поліекс Україна". <br> Всі права захищені.</a>
+							</li>
+						</ul>
+					</div>
+
+					<div class="footer__contacts">
+						<h3>Контактна інформація:</h3>
+						<ul>
+							<li>
+								<a href="#!" class="bold">+380 (50) 640-07-48</a>
+							</li>
+
+							<li>
+								<a href="#!">polyex.sales@gmail.com</a>
+							</li>
+
+							<li>
+								<a href="#!"><span class="bold">м. Чернівці </span><br> Руська 136</a>
+							</li>
+						</ul>
+
+						<div class="footer__social" aria-label="Соціальні мережі">
+							<ul>
+								<li>
+									<a href="https://facebook.com" aria-label="Facebook">
+										<img src="img/main/footer-facebook.svg" alt="Facebook">
+									</a>
+								</li>
+								<li>
+									<a href="https://instagram.com" aria-label="Instagram">
+										<img src="img/main/footer-instagram.svg" alt="Instagram">
+									</a>
+								</li>
+								<li>
+									<a href="viber://chat?number=+123456789" aria-label="Viber">
+										<img src="img/main/footer-viber.svg" alt="Viber">
+									</a>
+								</li>
+								<li>
+									<a href="https://t.me/yourusername" aria-label="Telegram">
+										<img src="img/main/footer-telegram.svg" alt="Telegram">
+									</a>
+								</li>
+							</ul>
+						</div>
+
+
+					</div>
+				</div>
+			</div>
+		</footer>
+	</div>
+
+	<script src="js/app.min.js?_v=20250409003912"></script>
+</body>
+
+</html>
